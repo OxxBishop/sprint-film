@@ -1,0 +1,251 @@
+{
+ "glb": "lush.glb",
+ "glbBytes": 6350340,
+ "tris": 149428,
+ "drawCalls": 17,
+ "colliderTris": 20719,
+ "fruitEmpties": 286,
+ "extensionsUsed": [],
+ "meshes": [
+  {
+   "node": "COL_GROUND",
+   "material": "mat_col_hidden",
+   "tris": 4104,
+   "verts": 8208,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n"
+   ]
+  },
+  {
+   "node": "COL_ROCKS",
+   "material": "mat_col_hidden",
+   "tris": 2116,
+   "verts": 6348,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n"
+   ]
+  },
+  {
+   "node": "COL_TREES",
+   "material": "mat_col_hidden",
+   "tris": 14499,
+   "verts": 43497,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n"
+   ]
+  },
+  {
+   "node": "ENV_BARK",
+   "material": "MAT_LUSH_ARCH",
+   "tris": 53042,
+   "verts": 40175,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n",
+    "TEXCOORD_1:5123n"
+   ]
+  },
+  {
+   "node": "ENV_FLORA",
+   "material": "MAT_LUSH_FLORA",
+   "tris": 11664,
+   "verts": 20583,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n",
+    "TEXCOORD_1:5123n"
+   ]
+  },
+  {
+   "node": "ENV_GLOW",
+   "material": "MAT_LUSH_ARCH",
+   "tris": 10032,
+   "verts": 6669,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n",
+    "TEXCOORD_1:5123n"
+   ]
+  },
+  {
+   "node": "ENV_TERRAIN",
+   "material": "MAT_LUSH_FLORA",
+   "tris": 9628,
+   "verts": 4956,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n",
+    "TEXCOORD_1:5123n"
+   ]
+  },
+  {
+   "node": "ENV_VINES",
+   "material": "MAT_LUSH_ARCH",
+   "tris": 29406,
+   "verts": 24250,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n",
+    "TEXCOORD_1:5123n"
+   ]
+  },
+  {
+   "node": "FX_MIST_0",
+   "material": "mat_fx_mist",
+   "tris": 2,
+   "verts": 4,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n"
+   ]
+  },
+  {
+   "node": "FX_MIST_1",
+   "material": "mat_fx_mist",
+   "tris": 2,
+   "verts": 4,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n"
+   ]
+  },
+  {
+   "node": "FX_MIST_2",
+   "material": "mat_fx_mist",
+   "tris": 2,
+   "verts": 4,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n"
+   ]
+  },
+  {
+   "node": "FX_MIST_3",
+   "material": "mat_fx_mist",
+   "tris": 2,
+   "verts": 4,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n"
+   ]
+  },
+  {
+   "node": "FX_MIST_4",
+   "material": "mat_fx_mist",
+   "tris": 2,
+   "verts": 4,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n"
+   ]
+  },
+  {
+   "node": "FX_SHAFT_0",
+   "material": "mat_fx_shaft",
+   "tris": 12,
+   "verts": 24,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n"
+   ]
+  },
+  {
+   "node": "FX_SHAFT_1",
+   "material": "mat_fx_shaft",
+   "tris": 12,
+   "verts": 24,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n"
+   ]
+  },
+  {
+   "node": "FX_SHAFT_2",
+   "material": "mat_fx_shaft",
+   "tris": 12,
+   "verts": 24,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n"
+   ]
+  },
+  {
+   "node": "FX_SHAFT_3",
+   "material": "mat_fx_shaft",
+   "tris": 12,
+   "verts": 24,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n"
+   ]
+  },
+  {
+   "node": "LEAF_CANOPY",
+   "material": "MAT_LEAF_CANOPY",
+   "tris": 20798,
+   "verts": 41596,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n",
+    "TEXCOORD_1:5123n",
+    "COLOR_0:5121n"
+   ]
+  },
+  {
+   "node": "LEAF_FERNS",
+   "material": "MAT_LEAF_FERNS",
+   "tris": 10800,
+   "verts": 21600,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n",
+    "TEXCOORD_1:5123n",
+    "COLOR_0:5121n"
+   ]
+  },
+  {
+   "node": "LEAF_GRASS",
+   "material": "MAT_LEAF_GRASS",
+   "tris": 4000,
+   "verts": 8000,
+   "attrs": [
+    "POSITION:5126",
+    "NORMAL:5120n",
+    "TEXCOORD_0:5123n",
+    "TEXCOORD_1:5123n",
+    "COLOR_0:5121n"
+   ]
+  }
+ ],
+ "extras": {
+  "lightmapScale": 4,
+  "lightmapEncoding": "linear-8bit-rgb-irradiance-div-4-alpha-ao",
+  "textures": {
+   "archAlbedo": "lush_arch_albedo.webp",
+   "floraAlbedo": "lush_flora_albedo.webp",
+   "lightmapRGBA": "lush_lightmap.webp",
+   "leafAlbedoRGBA": "lush_leaf_albedo.webp"
+  },
+  "author": "atelier",
+  "lushBuild": "atelier-lush Gate 2 (owner-approved r2: spaced soft beams), locked master v3 30a8266f (r2 + approved pitchers)"
+ }
+}

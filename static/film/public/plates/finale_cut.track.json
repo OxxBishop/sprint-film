@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "world": "finale",
+ "fps": 24,
+ "duration": 27.5,
+ "near": 0.3,
+ "far": 60000.0,
+ "plate_fov": 54.849,
+ "holds": [],
+ "cues": {
+  "enter_t": 0.0,
+  "outside_t": [
+   0.0,
+   8.0
+  ],
+  "landing_t": [
+   2.417,
+   4.792,
+   7.208
+  ],
+  "pov_t": 8.0,
+  "pov_step_t": [
+   8.15,
+   9.1,
+   10.0
+  ],
+  "lights_leave_lantern_t": 10.4,
+  "flight_t": [
+   10.4,
+   18.05
+  ],
+  "look_t": 17.6,
+  "arrive_t": 18.05,
+  "wow_vo_t": 18.1,
+  "glide_back_t": [
+   18.4,
+   22.0
+  ],
+  "head_drop_t": 22.0,
+  "drink_t": [
+   23.0,
+   24.2,
+   25.4
+  ],
+  "fade_t": 26.3,
+  "end_t": 27.5,
+  "overlay": "finale_cut.overlay.json",
+  "note": "Full-screen pre-rendered cutscene, no letterbox, no baked balcony. 0-8 s OUTSIDE shot: the tortoise's footsteps + FLIP splash on the water (landing camera jolt baked in): HIDE every live layer (balcony, hands, HUD) for 0 <= t < 8.0. At 8.0 one hard cut (no dip) to the rider's POV: SHOW live balcony + hands, driven per frame from finale_cut.overlay.json (t 8.0-27.46: zoom, anchor, lamp, head_drop_px, lift) via camera.setViewOffset(1920,1080, ax-960/zoom, ay-540/zoom, 1920/zoom, 1080/zoom). Lantern lights leave from inside the glass at 10.4, camera follows them to the cathedral door (arrive 18.05, 'Wow.' VO 18.1), glides back to the balcony 18.4-22, the tortoise drinks (sips 23.0/24.2/25.4). Plate fades to black 26.3-27.5 (fade live layers with it), then the lobby/shock sequence."
+ },
+ "frames": [
+  {
+   "frame": 0,
+   "t": 0.0,
+   "pos": [
+    0.0,
+    2.116,
+    0.0
+   ],
+   "quat": [
+    0.079634,
+    0.0,
+    0.0,
+    0.996824
+   ],
+   "fov": 54.849
+  },
+  {
+   "frame": 659,
+   "t": 27.45833,
+   "pos": [
+    0.0,
+    2.116,
+    0.0
+   ],
+   "quat": [
+    0.079634,
+    0.0,
+    0.0,
+    0.996824
+   ],
+   "fov": 54.849
+  }
+ ]
+}

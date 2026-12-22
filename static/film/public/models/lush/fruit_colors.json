@@ -1,0 +1,4382 @@
+{
+ "FRUIT_000": {
+  "point": 5,
+  "random": 0.93475,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.259,
+  "pos_blender": [
+   -233.41,
+   -19.15,
+   280.04
+  ],
+  "skin": "#283127",
+  "glow": "#9cdc9f",
+  "core": "#c5f3ca"
+ },
+ "FRUIT_001": {
+  "point": 6,
+  "random": 0.85695,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.522,
+  "pos_blender": [
+   -255.68,
+   -73.59,
+   272.18
+  ],
+  "skin": "#3c261b",
+  "glow": "#d5c178",
+  "core": "#e9e4ac"
+ },
+ "FRUIT_002": {
+  "point": 7,
+  "random": 0.23532,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.776,
+  "pos_blender": [
+   -247.49,
+   -92.85,
+   255.79
+  ],
+  "skin": "#093b51",
+  "glow": "#40ddf2",
+  "core": "#a0edf5"
+ },
+ "FRUIT_003": {
+  "point": 8,
+  "random": 0.77379,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.289,
+  "pos_blender": [
+   -244.85,
+   -88.73,
+   264.08
+  ],
+  "skin": "#49160e",
+  "glow": "#fe9f43",
+  "core": "#fbd4a4"
+ },
+ "FRUIT_004": {
+  "point": 9,
+  "random": 0.34929,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 10.593,
+  "pos_blender": [
+   -246.38,
+   -90.89,
+   260.94
+  ],
+  "skin": "#153655",
+  "glow": "#6ac9ff",
+  "core": "#a0e4ff"
+ },
+ "FRUIT_005": {
+  "point": 13,
+  "random": 0.81695,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 6.753,
+  "pos_blender": [
+   -216.78,
+   294.75,
+   216.29
+  ],
+  "skin": "#441e13",
+  "glow": "#ecb15b",
+  "core": "#f9dc99"
+ },
+ "FRUIT_006": {
+  "point": 14,
+  "random": 0.88444,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 9.553,
+  "pos_blender": [
+   -219.62,
+   294.94,
+   220.1
+  ],
+  "skin": "#362a20",
+  "glow": "#c3cb87",
+  "core": "#ddeab7"
+ },
+ "FRUIT_007": {
+  "point": 15,
+  "random": 0.68445,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.321,
+  "pos_blender": [
+   -245.7,
+   -113.8,
+   264.91
+  ],
+  "skin": "#401330",
+  "glow": "#e88fb0",
+  "core": "#eec6d9"
+ },
+ "FRUIT_008": {
+  "point": 16,
+  "random": 0.05877,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.71,
+  "pos_blender": [
+   -249.7,
+   -114.91,
+   268.64
+  ],
+  "skin": "#073939",
+  "glow": "#3fecc9",
+  "core": "#9ffbe6"
+ },
+ "FRUIT_009": {
+  "point": 17,
+  "random": 0.33895,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.627,
+  "pos_blender": [
+   17.48,
+   65.16,
+   245.01
+  ],
+  "skin": "#133756",
+  "glow": "#63ccff",
+  "core": "#a0e5fe"
+ },
+ "FRUIT_010": {
+  "point": 18,
+  "random": 0.05412,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.789,
+  "pos_blender": [
+   -487.5,
+   -10.81,
+   230.38
+  ],
+  "skin": "#073938",
+  "glow": "#3fecc7",
+  "core": "#9ffbe5"
+ },
+ "FRUIT_011": {
+  "point": 19,
+  "random": 0.24977,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.025,
+  "pos_blender": [
+   -489.18,
+   -5.91,
+   233.84
+  ],
+  "skin": "#093b53",
+  "glow": "#40dcf5",
+  "core": "#a0ecf7"
+ },
+ "FRUIT_012": {
+  "point": 20,
+  "random": 0.42739,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.776,
+  "pos_blender": [
+   -490.31,
+   -4.81,
+   227.34
+  ],
+  "skin": "#202b51",
+  "glow": "#93adff",
+  "core": "#b7d8ff"
+ },
+ "FRUIT_013": {
+  "point": 21,
+  "random": 0.06182,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.309,
+  "pos_blender": [
+   -227.77,
+   -43.24,
+   244.28
+  ],
+  "skin": "#07393a",
+  "glow": "#3febc9",
+  "core": "#9ffbe6"
+ },
+ "FRUIT_014": {
+  "point": 22,
+  "random": 0.21801,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 9.368,
+  "pos_blender": [
+   -228.89,
+   -45.16,
+   240.54
+  ],
+  "skin": "#093b4f",
+  "glow": "#40dfee",
+  "core": "#a0eff4"
+ },
+ "FRUIT_015": {
+  "point": 23,
+  "random": 0.32635,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.202,
+  "pos_blender": [
+   -226.61,
+   -44.22,
+   246.61
+  ],
+  "skin": "#103957",
+  "glow": "#5ad0ff",
+  "core": "#a0e6fd"
+ },
+ "FRUIT_016": {
+  "point": 27,
+  "random": 0.35798,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.039,
+  "pos_blender": [
+   -16.86,
+   0.45,
+   318.73
+  ],
+  "skin": "#163555",
+  "glow": "#70c6ff",
+  "core": "#a3e3ff"
+ },
+ "FRUIT_017": {
+  "point": 28,
+  "random": 0.71054,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.773,
+  "pos_blender": [
+   -19.4,
+   -0.11,
+   318.69
+  ],
+  "skin": "#431429",
+  "glow": "#ee949a",
+  "core": "#f2cbcc"
+ },
+ "FRUIT_018": {
+  "point": 29,
+  "random": 0.51937,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.099,
+  "pos_blender": [
+   -25.55,
+   -249.83,
+   317.73
+  ],
+  "skin": "#29184c",
+  "glow": "#b683ff",
+  "core": "#cec8ff"
+ },
+ "FRUIT_019": {
+  "point": 30,
+  "random": 0.19583,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.271,
+  "pos_blender": [
+   -24.9,
+   -248.52,
+   327.37
+  ],
+  "skin": "#093b4c",
+  "glow": "#40e1ea",
+  "core": "#a0f0f2"
+ },
+ "FRUIT_020": {
+  "point": 31,
+  "random": 0.4862,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.053,
+  "pos_blender": [
+   -242.2,
+   122.77,
+   302.27
+  ],
+  "skin": "#26204e",
+  "glow": "#ab94ff",
+  "core": "#c6ceff"
+ },
+ "FRUIT_021": {
+  "point": 32,
+  "random": 0.458,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.405,
+  "pos_blender": [
+   -244.02,
+   120.53,
+   303.64
+  ],
+  "skin": "#23264f",
+  "glow": "#a0a1ff",
+  "core": "#bfd2ff"
+ },
+ "FRUIT_022": {
+  "point": 33,
+  "random": 0.7879,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.1,
+  "pos_blender": [
+   -231.97,
+   -68.91,
+   329.88
+  ],
+  "skin": "#49180b",
+  "glow": "#fba43c",
+  "core": "#fdd69a"
+ },
+ "FRUIT_023": {
+  "point": 34,
+  "random": 0.81823,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.539,
+  "pos_blender": [
+   -230.42,
+   -72.22,
+   324.2
+  ],
+  "skin": "#431f14",
+  "glow": "#ecb15c",
+  "core": "#f8dc9a"
+ },
+ "FRUIT_024": {
+  "point": 37,
+  "random": 0.36691,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 10.165,
+  "pos_blender": [
+   -195.47,
+   318.09,
+   225.52
+  ],
+  "skin": "#183455",
+  "glow": "#75c3ff",
+  "core": "#a5e1ff"
+ },
+ "FRUIT_025": {
+  "point": 38,
+  "random": 0.79097,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 6.978,
+  "pos_blender": [
+   -197.75,
+   313.33,
+   225.67
+  ],
+  "skin": "#48190c",
+  "glow": "#faa540",
+  "core": "#fed797"
+ },
+ "FRUIT_026": {
+  "point": 41,
+  "random": 0.89534,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.998,
+  "pos_blender": [
+   -95.83,
+   185.06,
+   111.69
+  ],
+  "skin": "#332b21",
+  "glow": "#bccf8d",
+  "core": "#d8ecbc"
+ },
+ "FRUIT_027": {
+  "point": 42,
+  "random": 0.07826,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.193,
+  "pos_blender": [
+   -91.01,
+   189.2,
+   119.61
+  ],
+  "skin": "#07393c",
+  "glow": "#3feace",
+  "core": "#9ff9e7"
+ },
+ "FRUIT_028": {
+  "point": 43,
+  "random": 0.09324,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.516,
+  "pos_blender": [
+   -92.64,
+   189.35,
+   112.25
+  ],
+  "skin": "#07393f",
+  "glow": "#3fe9d2",
+  "core": "#9ff8e9"
+ },
+ "FRUIT_029": {
+  "point": 44,
+  "random": 0.88421,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.368,
+  "pos_blender": [
+   -307.36,
+   219.19,
+   180.82
+  ],
+  "skin": "#362a20",
+  "glow": "#c4cb87",
+  "core": "#dde9b7"
+ },
+ "FRUIT_030": {
+  "point": 45,
+  "random": 0.14744,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 9.582,
+  "pos_blender": [
+   -306.04,
+   218.86,
+   182.09
+  ],
+  "skin": "#083a46",
+  "glow": "#3fe5df",
+  "core": "#9ff4ee"
+ },
+ "FRUIT_031": {
+  "point": 46,
+  "random": 0.67734,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.655,
+  "pos_blender": [
+   -471.18,
+   159.8,
+   50.14
+  ],
+  "skin": "#3f1332",
+  "glow": "#e68db5",
+  "core": "#edc5dd"
+ },
+ "FRUIT_032": {
+  "point": 47,
+  "random": 0.77225,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.863,
+  "pos_blender": [
+   -473.83,
+   161.29,
+   45.16
+  ],
+  "skin": "#49160f",
+  "glow": "#fd9f47",
+  "core": "#fbd4a6"
+ },
+ "FRUIT_033": {
+  "point": 48,
+  "random": 0.69875,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 7.002,
+  "pos_blender": [
+   -471.63,
+   161.87,
+   49.41
+  ],
+  "skin": "#41132d",
+  "glow": "#eb91a4",
+  "core": "#f0c9d2"
+ },
+ "FRUIT_034": {
+  "point": 49,
+  "random": 0.5252,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.218,
+  "pos_blender": [
+   -470.95,
+   145.28,
+   49.24
+  ],
+  "skin": "#2a174c",
+  "glow": "#b880ff",
+  "core": "#d0c7ff"
+ },
+ "FRUIT_035": {
+  "point": 50,
+  "random": 0.36167,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.391,
+  "pos_blender": [
+   -470.47,
+   140.08,
+   52.86
+  ],
+  "skin": "#173555",
+  "glow": "#72c5ff",
+  "core": "#a4e2ff"
+ },
+ "FRUIT_036": {
+  "point": 56,
+  "random": 0.60333,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.383,
+  "pos_blender": [
+   -97.01,
+   212.51,
+   117.37
+  ],
+  "skin": "#351041",
+  "glow": "#d17de4",
+  "core": "#e1b9fe"
+ },
+ "FRUIT_037": {
+  "point": 57,
+  "random": 0.37549,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 6.714,
+  "pos_blender": [
+   -94.39,
+   209.25,
+   118.13
+  ],
+  "skin": "#193354",
+  "glow": "#7ac0ff",
+  "core": "#a8e0ff"
+ },
+ "FRUIT_038": {
+  "point": 58,
+  "random": 0.62602,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.003,
+  "pos_blender": [
+   -71.14,
+   211.97,
+   153.8
+  ],
+  "skin": "#38113d",
+  "glow": "#d882d7",
+  "core": "#e4bdf4"
+ },
+ "FRUIT_039": {
+  "point": 59,
+  "random": 0.12628,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.205,
+  "pos_blender": [
+   -69.36,
+   213.05,
+   157.1
+  ],
+  "skin": "#083a43",
+  "glow": "#3fe6da",
+  "core": "#9ff6ec"
+ },
+ "FRUIT_040": {
+  "point": 60,
+  "random": 0.87619,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.975,
+  "pos_blender": [
+   -70.04,
+   212.25,
+   151.95
+  ],
+  "skin": "#38291e",
+  "glow": "#c9c883",
+  "core": "#e1e8b4"
+ },
+ "FRUIT_041": {
+  "point": 61,
+  "random": 0.70205,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 7.78,
+  "pos_blender": [
+   -140.01,
+   225.86,
+   93.41
+  ],
+  "skin": "#42142c",
+  "glow": "#ec92a1",
+  "core": "#f0c9d0"
+ },
+ "FRUIT_042": {
+  "point": 62,
+  "random": 0.39507,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.07,
+  "pos_blender": [
+   -139.35,
+   226.14,
+   94.84
+  ],
+  "skin": "#1c3053",
+  "glow": "#84b9ff",
+  "core": "#aeddff"
+ },
+ "FRUIT_043": {
+  "point": 71,
+  "random": 0.3291,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.991,
+  "pos_blender": [
+   -136.7,
+   130.34,
+   104.15
+  ],
+  "skin": "#113957",
+  "glow": "#5ccfff",
+  "core": "#a0e6fd"
+ },
+ "FRUIT_044": {
+  "point": 72,
+  "random": 0.70556,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.619,
+  "pos_blender": [
+   -139.34,
+   127.18,
+   105.53
+  ],
+  "skin": "#42142b",
+  "glow": "#ed939e",
+  "core": "#f1cace"
+ },
+ "FRUIT_045": {
+  "point": 73,
+  "random": 0.62828,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.985,
+  "pos_blender": [
+   -125.97,
+   106.53,
+   113.32
+  ],
+  "skin": "#38113d",
+  "glow": "#d883d6",
+  "core": "#e5bdf3"
+ },
+ "FRUIT_046": {
+  "point": 74,
+  "random": 0.79017,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.474,
+  "pos_blender": [
+   -127.25,
+   109.66,
+   120.29
+  ],
+  "skin": "#48190c",
+  "glow": "#faa53f",
+  "core": "#fed798"
+ },
+ "FRUIT_047": {
+  "point": 75,
+  "random": 0.48191,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.725,
+  "pos_blender": [
+   -318.22,
+   185.24,
+   106.46
+  ],
+  "skin": "#26214e",
+  "glow": "#a996ff",
+  "core": "#c5ceff"
+ },
+ "FRUIT_048": {
+  "point": 76,
+  "random": 0.94621,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.512,
+  "pos_blender": [
+   -320.82,
+   187.08,
+   108.01
+  ],
+  "skin": "#253228",
+  "glow": "#91e0a4",
+  "core": "#bff5ce"
+ },
+ "FRUIT_049": {
+  "point": 77,
+  "random": 0.99829,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.813,
+  "pos_blender": [
+   -371.21,
+   161.62,
+   31.27
+  ],
+  "skin": "#08382e",
+  "glow": "#44f0b7",
+  "core": "#a0ffdf"
+ },
+ "FRUIT_050": {
+  "point": 78,
+  "random": 0.72776,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.751,
+  "pos_blender": [
+   -374.63,
+   158.92,
+   23.86
+  ],
+  "skin": "#441424",
+  "glow": "#f39789",
+  "core": "#f4cdc2"
+ },
+ "FRUIT_051": {
+  "point": 79,
+  "random": 0.84658,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 10.635,
+  "pos_blender": [
+   -117.98,
+   241.32,
+   163.9
+  ],
+  "skin": "#3e2419",
+  "glow": "#dcbd71",
+  "core": "#ede2a7"
+ },
+ "FRUIT_052": {
+  "point": 80,
+  "random": 0.45856,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.853,
+  "pos_blender": [
+   -124.44,
+   243.87,
+   156.05
+  ],
+  "skin": "#23264f",
+  "glow": "#a0a0ff",
+  "core": "#bfd2ff"
+ },
+ "FRUIT_053": {
+  "point": 81,
+  "random": 0.57099,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.676,
+  "pos_blender": [
+   -122.38,
+   242.5,
+   159.02
+  ],
+  "skin": "#300f47",
+  "glow": "#c775f5",
+  "core": "#dabeff"
+ },
+ "FRUIT_054": {
+  "point": 82,
+  "random": 0.54552,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.509,
+  "pos_blender": [
+   -162.13,
+   198.84,
+   80.07
+  ],
+  "skin": "#2c104a",
+  "glow": "#bf73ff",
+  "core": "#d4c3ff"
+ },
+ "FRUIT_055": {
+  "point": 83,
+  "random": 0.63686,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.253,
+  "pos_blender": [
+   -161.24,
+   198.87,
+   80.72
+  ],
+  "skin": "#39113b",
+  "glow": "#db85d0",
+  "core": "#e6beef"
+ },
+ "FRUIT_056": {
+  "point": 84,
+  "random": 0.77322,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.697,
+  "pos_blender": [
+   -246.23,
+   208.07,
+   64.53
+  ],
+  "skin": "#49160e",
+  "glow": "#fd9f44",
+  "core": "#fbd4a5"
+ },
+ "FRUIT_057": {
+  "point": 85,
+  "random": 0.24419,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 9.808,
+  "pos_blender": [
+   -169.02,
+   143.75,
+   77.9
+  ],
+  "skin": "#093b52",
+  "glow": "#40ddf4",
+  "core": "#a0edf6"
+ },
+ "FRUIT_058": {
+  "point": 86,
+  "random": 0.50868,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.662,
+  "pos_blender": [
+   -164.97,
+   142.26,
+   74.27
+  ],
+  "skin": "#281b4d",
+  "glow": "#b389ff",
+  "core": "#cccaff"
+ },
+ "FRUIT_059": {
+  "point": 87,
+  "random": 0.57732,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.769,
+  "pos_blender": [
+   -166.82,
+   145.23,
+   74.99
+  ],
+  "skin": "#310f46",
+  "glow": "#c977f2",
+  "core": "#dbbdff"
+ },
+ "FRUIT_060": {
+  "point": 88,
+  "random": 0.06604,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.233,
+  "pos_blender": [
+   -183.41,
+   147.91,
+   26.98
+  ],
+  "skin": "#07393a",
+  "glow": "#3febcb",
+  "core": "#9ffae6"
+ },
+ "FRUIT_061": {
+  "point": 89,
+  "random": 0.23288,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.204,
+  "pos_blender": [
+   -184.83,
+   142.88,
+   30.72
+  ],
+  "skin": "#093b51",
+  "glow": "#40def1",
+  "core": "#a0edf5"
+ },
+ "FRUIT_062": {
+  "point": 90,
+  "random": 0.52076,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.426,
+  "pos_blender": [
+   -58.98,
+   198.55,
+   77.15
+  ],
+  "skin": "#29184c",
+  "glow": "#b782ff",
+  "core": "#cec7ff"
+ },
+ "FRUIT_063": {
+  "point": 91,
+  "random": 0.42376,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.024,
+  "pos_blender": [
+   -58.45,
+   191.81,
+   76.77
+  ],
+  "skin": "#1f2c51",
+  "glow": "#92afff",
+  "core": "#b6d8ff"
+ },
+ "FRUIT_064": {
+  "point": 92,
+  "random": 0.54836,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.693,
+  "pos_blender": [
+   -53.3,
+   197.9,
+   81.36
+  ],
+  "skin": "#2c0f4a",
+  "glow": "#bf71ff",
+  "core": "#d5c2ff"
+ },
+ "FRUIT_065": {
+  "point": 93,
+  "random": 0.50882,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.724,
+  "pos_blender": [
+   -77.0,
+   141.74,
+   33.45
+  ],
+  "skin": "#281b4d",
+  "glow": "#b389ff",
+  "core": "#cccaff"
+ },
+ "FRUIT_066": {
+  "point": 94,
+  "random": 0.08083,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.819,
+  "pos_blender": [
+   -391.89,
+   301.5,
+   92.51
+  ],
+  "skin": "#07393d",
+  "glow": "#3feace",
+  "core": "#9ff9e8"
+ },
+ "FRUIT_067": {
+  "point": 95,
+  "random": 0.01371,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 6.729,
+  "pos_blender": [
+   -392.79,
+   302.41,
+   91.26
+  ],
+  "skin": "#063831",
+  "glow": "#3fefbc",
+  "core": "#9ffee1"
+ },
+ "FRUIT_068": {
+  "point": 96,
+  "random": 0.86716,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.497,
+  "pos_blender": [
+   -180.11,
+   151.86,
+   109.15
+  ],
+  "skin": "#3a271d",
+  "glow": "#cfc57e",
+  "core": "#e5e6b0"
+ },
+ "FRUIT_069": {
+  "point": 97,
+  "random": 0.99107,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.189,
+  "pos_blender": [
+   -182.49,
+   152.01,
+   108.66
+  ],
+  "skin": "#0e372d",
+  "glow": "#54edb5",
+  "core": "#a5fddd"
+ },
+ "FRUIT_070": {
+  "point": 98,
+  "random": 0.17693,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 10.01,
+  "pos_blender": [
+   -176.71,
+   151.06,
+   121.44
+  ],
+  "skin": "#083a4a",
+  "glow": "#40e2e5",
+  "core": "#a0f2f0"
+ },
+ "FRUIT_071": {
+  "point": 99,
+  "random": 0.67242,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.187,
+  "pos_blender": [
+   -197.65,
+   112.06,
+   39.29
+  ],
+  "skin": "#3e1333",
+  "glow": "#e48cb9",
+  "core": "#ecc4df"
+ },
+ "FRUIT_072": {
+  "point": 100,
+  "random": 0.33838,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.983,
+  "pos_blender": [
+   -197.41,
+   114.26,
+   32.92
+  ],
+  "skin": "#133856",
+  "glow": "#63ccff",
+  "core": "#a0e5fe"
+ },
+ "FRUIT_073": {
+  "point": 101,
+  "random": 0.11419,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.524,
+  "pos_blender": [
+   -234.33,
+   87.04,
+   42.18
+  ],
+  "skin": "#083a42",
+  "glow": "#3fe7d7",
+  "core": "#9ff7eb"
+ },
+ "FRUIT_074": {
+  "point": 102,
+  "random": 0.13955,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.048,
+  "pos_blender": [
+   -235.35,
+   86.41,
+   39.06
+  ],
+  "skin": "#083a45",
+  "glow": "#3fe5dd",
+  "core": "#9ff5ed"
+ },
+ "FRUIT_075": {
+  "point": 103,
+  "random": 0.50682,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.312,
+  "pos_blender": [
+   -235.45,
+   84.45,
+   41.82
+  ],
+  "skin": "#281c4d",
+  "glow": "#b28aff",
+  "core": "#cbcaff"
+ },
+ "FRUIT_076": {
+  "point": 107,
+  "random": 0.79079,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.669,
+  "pos_blender": [
+   -529.39,
+   167.17,
+   80.76
+  ],
+  "skin": "#48190c",
+  "glow": "#faa540",
+  "core": "#fed798"
+ },
+ "FRUIT_077": {
+  "point": 108,
+  "random": 0.59607,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.558,
+  "pos_blender": [
+   -550.01,
+   94.46,
+   23.61
+  ],
+  "skin": "#341042",
+  "glow": "#cf7ce8",
+  "core": "#dfb9ff"
+ },
+ "FRUIT_078": {
+  "point": 109,
+  "random": 0.75006,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.012,
+  "pos_blender": [
+   -548.71,
+   95.0,
+   26.21
+  ],
+  "skin": "#47151b",
+  "glow": "#f89b6e",
+  "core": "#f8d1b4"
+ },
+ "FRUIT_079": {
+  "point": 110,
+  "random": 0.01577,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.324,
+  "pos_blender": [
+   -550.83,
+   98.06,
+   25.3
+  ],
+  "skin": "#063831",
+  "glow": "#3fefbd",
+  "core": "#9ffee2"
+ },
+ "FRUIT_080": {
+  "point": 111,
+  "random": 0.79905,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 9.405,
+  "pos_blender": [
+   -148.89,
+   109.22,
+   34.91
+  ],
+  "skin": "#471b0f",
+  "glow": "#f6a94a",
+  "core": "#ffd891"
+ },
+ "FRUIT_081": {
+  "point": 112,
+  "random": 0.61194,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.969,
+  "pos_blender": [
+   -54.62,
+   138.06,
+   144.69
+  ],
+  "skin": "#361040",
+  "glow": "#d37fdf",
+  "core": "#e2bafa"
+ },
+ "FRUIT_082": {
+  "point": 113,
+  "random": 0.06469,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.96,
+  "pos_blender": [
+   -56.01,
+   138.23,
+   138.34
+  ],
+  "skin": "#07393a",
+  "glow": "#3febca",
+  "core": "#9ffae6"
+ },
+ "FRUIT_083": {
+  "point": 114,
+  "random": 0.43265,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.665,
+  "pos_blender": [
+   -435.99,
+   113.52,
+   113.91
+  ],
+  "skin": "#202a51",
+  "glow": "#96abff",
+  "core": "#b8d7ff"
+ },
+ "FRUIT_084": {
+  "point": 115,
+  "random": 0.03547,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.068,
+  "pos_blender": [
+   -466.76,
+   132.39,
+   84.1
+  ],
+  "skin": "#063835",
+  "glow": "#3fedc2",
+  "core": "#9ffce3"
+ },
+ "FRUIT_085": {
+  "point": 116,
+  "random": 0.68481,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.745,
+  "pos_blender": [
+   -465.41,
+   131.33,
+   81.16
+  ],
+  "skin": "#401330",
+  "glow": "#e88faf",
+  "core": "#eec6d9"
+ },
+ "FRUIT_086": {
+  "point": 117,
+  "random": 0.04618,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.865,
+  "pos_blender": [
+   -472.16,
+   127.32,
+   23.07
+  ],
+  "skin": "#073937",
+  "glow": "#3fedc5",
+  "core": "#9ffce4"
+ },
+ "FRUIT_087": {
+  "point": 118,
+  "random": 0.97881,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 6.523,
+  "pos_blender": [
+   -474.23,
+   126.36,
+   27.21
+  ],
+  "skin": "#16362c",
+  "glow": "#69eab0",
+  "core": "#adfbd9"
+ },
+ "FRUIT_088": {
+  "point": 119,
+  "random": 0.64536,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.5,
+  "pos_blender": [
+   -178.79,
+   118.41,
+   61.37
+  ],
+  "skin": "#3b1239",
+  "glow": "#dd87cb",
+  "core": "#e8c0ec"
+ },
+ "FRUIT_089": {
+  "point": 120,
+  "random": 0.89846,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.946,
+  "pos_blender": [
+   -176.68,
+   121.21,
+   62.0
+  ],
+  "skin": "#332c22",
+  "glow": "#bad08e",
+  "core": "#d7ecbd"
+ },
+ "FRUIT_090": {
+  "point": 121,
+  "random": 0.9643,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.252,
+  "pos_blender": [
+   -166.84,
+   130.07,
+   46.17
+  ],
+  "skin": "#1e342a",
+  "glow": "#7de5ab",
+  "core": "#b5f9d5"
+ },
+ "FRUIT_091": {
+  "point": 122,
+  "random": 0.00567,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.014,
+  "pos_blender": [
+   -164.62,
+   124.34,
+   54.97
+  ],
+  "skin": "#06382f",
+  "glow": "#3ff0ba",
+  "core": "#9fffe1"
+ },
+ "FRUIT_092": {
+  "point": 123,
+  "random": 0.90783,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.861,
+  "pos_blender": [
+   -168.22,
+   125.42,
+   51.88
+  ],
+  "skin": "#302d23",
+  "glow": "#b2d393",
+  "core": "#d2eec1"
+ },
+ "FRUIT_093": {
+  "point": 124,
+  "random": 0.29612,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 10.457,
+  "pos_blender": [
+   -213.41,
+   260.83,
+   115.12
+  ],
+  "skin": "#0a3c58",
+  "glow": "#40d8fe",
+  "core": "#a0e8fb"
+ },
+ "FRUIT_094": {
+  "point": 125,
+  "random": 0.87004,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.852,
+  "pos_blender": [
+   -199.33,
+   198.14,
+   69.99
+  ],
+  "skin": "#39281d",
+  "glow": "#cdc67f",
+  "core": "#e3e7b1"
+ },
+ "FRUIT_095": {
+  "point": 126,
+  "random": 0.75303,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.168,
+  "pos_blender": [
+   -196.39,
+   197.77,
+   67.22
+  ],
+  "skin": "#47151a",
+  "glow": "#f99b6a",
+  "core": "#f8d1b3"
+ },
+ "FRUIT_096": {
+  "point": 127,
+  "random": 0.02957,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 6.722,
+  "pos_blender": [
+   -542.14,
+   104.13,
+   51.57
+  ],
+  "skin": "#063834",
+  "glow": "#3feec1",
+  "core": "#9ffde3"
+ },
+ "FRUIT_097": {
+  "point": 128,
+  "random": 0.54333,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.325,
+  "pos_blender": [
+   -542.15,
+   100.47,
+   56.46
+  ],
+  "skin": "#2b114a",
+  "glow": "#be74ff",
+  "core": "#d4c3ff"
+ },
+ "FRUIT_098": {
+  "point": 129,
+  "random": 0.14447,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.265,
+  "pos_blender": [
+   -537.68,
+   109.17,
+   52.63
+  ],
+  "skin": "#083a46",
+  "glow": "#3fe5de",
+  "core": "#9ff4ed"
+ },
+ "FRUIT_099": {
+  "point": 130,
+  "random": 0.96661,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.968,
+  "pos_blender": [
+   -51.02,
+   90.37,
+   57.72
+  ],
+  "skin": "#1c342a",
+  "glow": "#7ae6ac",
+  "core": "#b4f9d5"
+ },
+ "FRUIT_100": {
+  "point": 131,
+  "random": 0.23824,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.269,
+  "pos_blender": [
+   -48.39,
+   93.64,
+   54.54
+  ],
+  "skin": "#093b51",
+  "glow": "#40ddf3",
+  "core": "#a0edf6"
+ },
+ "FRUIT_101": {
+  "point": 133,
+  "random": 0.60314,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.218,
+  "pos_blender": [
+   -245.33,
+   168.08,
+   33.89
+  ],
+  "skin": "#351041",
+  "glow": "#d17de4",
+  "core": "#e1b9fe"
+ },
+ "FRUIT_102": {
+  "point": 137,
+  "random": 0.13928,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.66,
+  "pos_blender": [
+   -341.06,
+   142.41,
+   94.75
+  ],
+  "skin": "#083a45",
+  "glow": "#3fe5dd",
+  "core": "#9ff5ed"
+ },
+ "FRUIT_103": {
+  "point": 138,
+  "random": 0.82902,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.408,
+  "pos_blender": [
+   -344.49,
+   142.85,
+   94.09
+  ],
+  "skin": "#412116",
+  "glow": "#e6b665",
+  "core": "#f4de9f"
+ },
+ "FRUIT_104": {
+  "point": 139,
+  "random": 0.72821,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.165,
+  "pos_blender": [
+   -343.98,
+   140.4,
+   95.09
+  ],
+  "skin": "#451424",
+  "glow": "#f39788",
+  "core": "#f4cdc2"
+ },
+ "FRUIT_105": {
+  "point": 140,
+  "random": 0.59948,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.285,
+  "pos_blender": [
+   -378.6,
+   117.07,
+   23.64
+  ],
+  "skin": "#341042",
+  "glow": "#d07ce6",
+  "core": "#e0b8ff"
+ },
+ "FRUIT_106": {
+  "point": 141,
+  "random": 0.28646,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.89,
+  "pos_blender": [
+   -212.76,
+   130.74,
+   103.09
+  ],
+  "skin": "#0a3c57",
+  "glow": "#40d9fc",
+  "core": "#a0e9fa"
+ },
+ "FRUIT_107": {
+  "point": 142,
+  "random": 0.52862,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.683,
+  "pos_blender": [
+   105.5,
+   203.98,
+   84.39
+  ],
+  "skin": "#2a164b",
+  "glow": "#b97eff",
+  "core": "#d0c6ff"
+ },
+ "FRUIT_108": {
+  "point": 143,
+  "random": 0.38242,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 6.955,
+  "pos_blender": [
+   -520.61,
+   145.93,
+   97.67
+  ],
+  "skin": "#1a3254",
+  "glow": "#7ebeff",
+  "core": "#aadfff"
+ },
+ "FRUIT_109": {
+  "point": 144,
+  "random": 0.36581,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.049,
+  "pos_blender": [
+   -530.96,
+   119.1,
+   27.74
+  ],
+  "skin": "#183455",
+  "glow": "#75c3ff",
+  "core": "#a5e2ff"
+ },
+ "FRUIT_110": {
+  "point": 145,
+  "random": 0.90557,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 9.088,
+  "pos_blender": [
+   -535.77,
+   112.99,
+   28.22
+  ],
+  "skin": "#312d23",
+  "glow": "#b4d392",
+  "core": "#d4eec0"
+ },
+ "FRUIT_111": {
+  "point": 146,
+  "random": 0.12874,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 6.747,
+  "pos_blender": [
+   -548.81,
+   120.8,
+   33.2
+  ],
+  "skin": "#083a44",
+  "glow": "#3fe6da",
+  "core": "#9ff6ec"
+ },
+ "FRUIT_112": {
+  "point": 147,
+  "random": 0.26217,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 9.904,
+  "pos_blender": [
+   -547.54,
+   122.11,
+   34.69
+  ],
+  "skin": "#093c54",
+  "glow": "#40dbf7",
+  "core": "#a0ebf8"
+ },
+ "FRUIT_113": {
+  "point": 148,
+  "random": 0.47528,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.633,
+  "pos_blender": [
+   -549.09,
+   121.97,
+   31.21
+  ],
+  "skin": "#25234e",
+  "glow": "#a799ff",
+  "core": "#c4cfff"
+ },
+ "FRUIT_114": {
+  "point": 149,
+  "random": 0.82318,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.737,
+  "pos_blender": [
+   -225.82,
+   105.34,
+   85.72
+  ],
+  "skin": "#432015",
+  "glow": "#e9b360",
+  "core": "#f6dd9c"
+ },
+ "FRUIT_115": {
+  "point": 150,
+  "random": 0.59696,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.658,
+  "pos_blender": [
+   -222.82,
+   102.71,
+   85.76
+  ],
+  "skin": "#341042",
+  "glow": "#cf7ce7",
+  "core": "#dfb9ff"
+ },
+ "FRUIT_116": {
+  "point": 151,
+  "random": 0.74863,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 6.695,
+  "pos_blender": [
+   -220.09,
+   102.19,
+   89.06
+  ],
+  "skin": "#47151c",
+  "glow": "#f89b70",
+  "core": "#f8d0b5"
+ },
+ "FRUIT_117": {
+  "point": 152,
+  "random": 0.79431,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 7.306,
+  "pos_blender": [
+   -104.12,
+   120.4,
+   49.93
+  ],
+  "skin": "#481a0d",
+  "glow": "#f8a745",
+  "core": "#fed795"
+ },
+ "FRUIT_118": {
+  "point": 153,
+  "random": 0.72916,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.709,
+  "pos_blender": [
+   -106.76,
+   121.69,
+   55.5
+  ],
+  "skin": "#451423",
+  "glow": "#f39787",
+  "core": "#f5cdc1"
+ },
+ "FRUIT_119": {
+  "point": 154,
+  "random": 0.15424,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.143,
+  "pos_blender": [
+   -102.79,
+   119.72,
+   54.26
+  ],
+  "skin": "#083a47",
+  "glow": "#40e4e0",
+  "core": "#9ff4ee"
+ },
+ "FRUIT_120": {
+  "point": 155,
+  "random": 0.80148,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.276,
+  "pos_blender": [
+   -95.22,
+   110.73,
+   47.26
+  ],
+  "skin": "#461b0f",
+  "glow": "#f4aa4d",
+  "core": "#fed891"
+ },
+ "FRUIT_121": {
+  "point": 159,
+  "random": 0.00929,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 7.38,
+  "pos_blender": [
+   -232.29,
+   -187.06,
+   124.85
+  ],
+  "skin": "#063830",
+  "glow": "#3fefbb",
+  "core": "#9ffee1"
+ },
+ "FRUIT_122": {
+  "point": 160,
+  "random": 0.29136,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.183,
+  "pos_blender": [
+   -227.32,
+   -188.6,
+   124.76
+  ],
+  "skin": "#0a3c57",
+  "glow": "#40d9fd",
+  "core": "#a0e9fa"
+ },
+ "FRUIT_123": {
+  "point": 161,
+  "random": 0.23654,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 10.244,
+  "pos_blender": [
+   -227.97,
+   -190.82,
+   125.47
+  ],
+  "skin": "#093b51",
+  "glow": "#40ddf2",
+  "core": "#a0edf6"
+ },
+ "FRUIT_124": {
+  "point": 165,
+  "random": 0.42623,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.617,
+  "pos_blender": [
+   97.18,
+   -299.9,
+   117.38
+  ],
+  "skin": "#202b51",
+  "glow": "#93aeff",
+  "core": "#b7d8ff"
+ },
+ "FRUIT_125": {
+  "point": 166,
+  "random": 0.44883,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.669,
+  "pos_blender": [
+   120.52,
+   -262.18,
+   89.57
+  ],
+  "skin": "#222850",
+  "glow": "#9ca5ff",
+  "core": "#bdd4ff"
+ },
+ "FRUIT_126": {
+  "point": 167,
+  "random": 0.05969,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.403,
+  "pos_blender": [
+   -588.24,
+   -276.4,
+   113.15
+  ],
+  "skin": "#073939",
+  "glow": "#3febc9",
+  "core": "#9ffbe6"
+ },
+ "FRUIT_127": {
+  "point": 168,
+  "random": 0.06799,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.178,
+  "pos_blender": [
+   -590.36,
+   -276.1,
+   115.87
+  ],
+  "skin": "#07393b",
+  "glow": "#3febcb",
+  "core": "#9ffae6"
+ },
+ "FRUIT_128": {
+  "point": 169,
+  "random": 0.18002,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 6.944,
+  "pos_blender": [
+   -616.23,
+   -192.29,
+   30.9
+  ],
+  "skin": "#083a4b",
+  "glow": "#40e2e6",
+  "core": "#a0f2f1"
+ },
+ "FRUIT_129": {
+  "point": 170,
+  "random": 0.56549,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 6.805,
+  "pos_blender": [
+   -617.18,
+   -189.08,
+   28.89
+  ],
+  "skin": "#2f0f48",
+  "glow": "#c574f8",
+  "core": "#d9bfff"
+ },
+ "FRUIT_130": {
+  "point": 174,
+  "random": 0.19291,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.616,
+  "pos_blender": [
+   -252.04,
+   -272.84,
+   77.67
+  ],
+  "skin": "#093b4c",
+  "glow": "#40e1e9",
+  "core": "#a0f1f2"
+ },
+ "FRUIT_131": {
+  "point": 175,
+  "random": 0.64005,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 10.531,
+  "pos_blender": [
+   -242.9,
+   -140.42,
+   122.67
+  ],
+  "skin": "#3a113a",
+  "glow": "#dc85ce",
+  "core": "#e7bfee"
+ },
+ "FRUIT_132": {
+  "point": 176,
+  "random": 0.67799,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.884,
+  "pos_blender": [
+   -244.78,
+   -139.58,
+   124.3
+  ],
+  "skin": "#3f1332",
+  "glow": "#e68db5",
+  "core": "#edc5dc"
+ },
+ "FRUIT_133": {
+  "point": 177,
+  "random": 0.01499,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.721,
+  "pos_blender": [
+   -245.69,
+   -142.63,
+   122.55
+  ],
+  "skin": "#063831",
+  "glow": "#3fefbc",
+  "core": "#9ffee1"
+ },
+ "FRUIT_134": {
+  "point": 178,
+  "random": 0.81513,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.465,
+  "pos_blender": [
+   -249.73,
+   -263.61,
+   181.17
+  ],
+  "skin": "#441e13",
+  "glow": "#edb05a",
+  "core": "#f9db98"
+ },
+ "FRUIT_135": {
+  "point": 179,
+  "random": 0.31321,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.23,
+  "pos_blender": [
+   -233.78,
+   -238.45,
+   77.52
+  ],
+  "skin": "#0e3b57",
+  "glow": "#4ed4ff",
+  "core": "#a0e7fc"
+ },
+ "FRUIT_136": {
+  "point": 180,
+  "random": 0.31386,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.141,
+  "pos_blender": [
+   -230.7,
+   -241.24,
+   78.56
+  ],
+  "skin": "#0e3a57",
+  "glow": "#4fd4ff",
+  "core": "#a0e7fc"
+ },
+ "FRUIT_137": {
+  "point": 181,
+  "random": 0.3978,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 6.93,
+  "pos_blender": [
+   -195.49,
+   -176.65,
+   210.49
+  ],
+  "skin": "#1c3053",
+  "glow": "#86b8ff",
+  "core": "#afdcff"
+ },
+ "FRUIT_138": {
+  "point": 182,
+  "random": 0.67769,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.886,
+  "pos_blender": [
+   -193.71,
+   -172.98,
+   219.35
+  ],
+  "skin": "#3f1332",
+  "glow": "#e68db5",
+  "core": "#edc5dd"
+ },
+ "FRUIT_139": {
+  "point": 183,
+  "random": 0.03846,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 6.564,
+  "pos_blender": [
+   -141.16,
+   -123.21,
+   102.17
+  ],
+  "skin": "#073936",
+  "glow": "#3fedc3",
+  "core": "#9ffce4"
+ },
+ "FRUIT_140": {
+  "point": 184,
+  "random": 0.02716,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.093,
+  "pos_blender": [
+   -154.04,
+   -118.72,
+   122.29
+  ],
+  "skin": "#063833",
+  "glow": "#3feec0",
+  "core": "#9ffde3"
+ },
+ "FRUIT_141": {
+  "point": 185,
+  "random": 0.5847,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.536,
+  "pos_blender": [
+   -150.91,
+   -116.1,
+   128.16
+  ],
+  "skin": "#320f44",
+  "glow": "#cb79ee",
+  "core": "#ddbbff"
+ },
+ "FRUIT_142": {
+  "point": 186,
+  "random": 0.32416,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 10.959,
+  "pos_blender": [
+   -148.93,
+   -153.16,
+   107.63
+  ],
+  "skin": "#103957",
+  "glow": "#58d1ff",
+  "core": "#a0e6fd"
+ },
+ "FRUIT_143": {
+  "point": 187,
+  "random": 0.14906,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.972,
+  "pos_blender": [
+   -145.09,
+   -153.24,
+   107.18
+  ],
+  "skin": "#083a47",
+  "glow": "#3fe4df",
+  "core": "#9ff4ee"
+ },
+ "FRUIT_144": {
+  "point": 188,
+  "random": 0.88517,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.454,
+  "pos_blender": [
+   -145.45,
+   -152.33,
+   106.62
+  ],
+  "skin": "#362a20",
+  "glow": "#c3cb88",
+  "core": "#ddeab8"
+ },
+ "FRUIT_145": {
+  "point": 189,
+  "random": 0.7951,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.839,
+  "pos_blender": [
+   -50.27,
+   -223.55,
+   98.55
+  ],
+  "skin": "#481a0d",
+  "glow": "#f8a746",
+  "core": "#fed794"
+ },
+ "FRUIT_146": {
+  "point": 190,
+  "random": 0.60541,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.084,
+  "pos_blender": [
+   -45.06,
+   -219.64,
+   97.09
+  ],
+  "skin": "#351041",
+  "glow": "#d27ee3",
+  "core": "#e1b9fd"
+ },
+ "FRUIT_147": {
+  "point": 191,
+  "random": 0.67393,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.839,
+  "pos_blender": [
+   -63.47,
+   -224.43,
+   109.12
+  ],
+  "skin": "#3e1333",
+  "glow": "#e58cb8",
+  "core": "#ecc5de"
+ },
+ "FRUIT_148": {
+  "point": 192,
+  "random": 0.35677,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.943,
+  "pos_blender": [
+   -62.46,
+   -224.87,
+   108.24
+  ],
+  "skin": "#163555",
+  "glow": "#6fc6ff",
+  "core": "#a2e3ff"
+ },
+ "FRUIT_149": {
+  "point": 193,
+  "random": 0.18599,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.77,
+  "pos_blender": [
+   -31.53,
+   -227.51,
+   80.99
+  ],
+  "skin": "#083b4b",
+  "glow": "#40e2e7",
+  "core": "#a0f1f1"
+ },
+ "FRUIT_150": {
+  "point": 194,
+  "random": 0.91215,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.736,
+  "pos_blender": [
+   -31.33,
+   -226.25,
+   83.64
+  ],
+  "skin": "#2f2e24",
+  "glow": "#afd595",
+  "core": "#d0efc2"
+ },
+ "FRUIT_151": {
+  "point": 195,
+  "random": 0.67,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 7.881,
+  "pos_blender": [
+   -570.25,
+   -205.34,
+   26.7
+  ],
+  "skin": "#3e1334",
+  "glow": "#e48cba",
+  "core": "#ebc4e0"
+ },
+ "FRUIT_152": {
+  "point": 196,
+  "random": 0.00124,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.097,
+  "pos_blender": [
+   -574.89,
+   -216.87,
+   39.03
+  ],
+  "skin": "#06382e",
+  "glow": "#3ff0b8",
+  "core": "#9fffe0"
+ },
+ "FRUIT_153": {
+  "point": 197,
+  "random": 0.49824,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.673,
+  "pos_blender": [
+   -160.82,
+   -125.05,
+   53.86
+  ],
+  "skin": "#271e4d",
+  "glow": "#af8eff",
+  "core": "#c9cbff"
+ },
+ "FRUIT_154": {
+  "point": 198,
+  "random": 0.9244,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 6.768,
+  "pos_blender": [
+   -165.79,
+   -129.38,
+   54.1
+  ],
+  "skin": "#2c2f25",
+  "glow": "#a5d99a",
+  "core": "#caf1c7"
+ },
+ "FRUIT_155": {
+  "point": 199,
+  "random": 0.19321,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.018,
+  "pos_blender": [
+   -161.42,
+   -125.75,
+   54.65
+  ],
+  "skin": "#093b4c",
+  "glow": "#40e1e9",
+  "core": "#a0f1f2"
+ },
+ "FRUIT_156": {
+  "point": 200,
+  "random": 0.49904,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.985,
+  "pos_blender": [
+   -182.22,
+   -154.89,
+   39.25
+  ],
+  "skin": "#271e4d",
+  "glow": "#af8eff",
+  "core": "#c9cbff"
+ },
+ "FRUIT_157": {
+  "point": 201,
+  "random": 0.27058,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 6.869,
+  "pos_blender": [
+   -178.3,
+   -159.4,
+   56.17
+  ],
+  "skin": "#0a3c55",
+  "glow": "#40dbf9",
+  "core": "#a0eaf8"
+ },
+ "FRUIT_158": {
+  "point": 202,
+  "random": 0.42963,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.901,
+  "pos_blender": [
+   -178.68,
+   -156.22,
+   55.64
+  ],
+  "skin": "#202b51",
+  "glow": "#94acff",
+  "core": "#b8d7ff"
+ },
+ "FRUIT_159": {
+  "point": 220,
+  "random": 0.97385,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.959,
+  "pos_blender": [
+   -691.08,
+   -182.42,
+   57.78
+  ],
+  "skin": "#19352b",
+  "glow": "#70e8ae",
+  "core": "#b0fad8"
+ },
+ "FRUIT_160": {
+  "point": 221,
+  "random": 0.00578,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.974,
+  "pos_blender": [
+   -689.0,
+   -179.52,
+   59.88
+  ],
+  "skin": "#06382f",
+  "glow": "#3ff0ba",
+  "core": "#9fffe1"
+ },
+ "FRUIT_161": {
+  "point": 222,
+  "random": 0.61273,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.588,
+  "pos_blender": [
+   -691.17,
+   -180.06,
+   54.89
+  ],
+  "skin": "#36103f",
+  "glow": "#d47fdf",
+  "core": "#e2bafa"
+ },
+ "FRUIT_162": {
+  "point": 223,
+  "random": 0.85871,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.035,
+  "pos_blender": [
+   -688.72,
+   -145.21,
+   41.25
+  ],
+  "skin": "#3c261c",
+  "glow": "#d4c279",
+  "core": "#e8e4ad"
+ },
+ "FRUIT_163": {
+  "point": 224,
+  "random": 0.25705,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.825,
+  "pos_blender": [
+   -570.56,
+   -176.74,
+   76.9
+  ],
+  "skin": "#093b53",
+  "glow": "#40dcf6",
+  "core": "#a0ecf7"
+ },
+ "FRUIT_164": {
+  "point": 225,
+  "random": 0.94946,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.222,
+  "pos_blender": [
+   -540.07,
+   -124.36,
+   75.7
+  ],
+  "skin": "#233228",
+  "glow": "#8de1a5",
+  "core": "#bdf6d0"
+ },
+ "FRUIT_165": {
+  "point": 226,
+  "random": 0.27847,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.34,
+  "pos_blender": [
+   -538.24,
+   -117.41,
+   82.12
+  ],
+  "skin": "#0a3c56",
+  "glow": "#40dafb",
+  "core": "#a0eaf9"
+ },
+ "FRUIT_166": {
+  "point": 227,
+  "random": 0.57571,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 6.672,
+  "pos_blender": [
+   -496.53,
+   -128.11,
+   64.79
+  ],
+  "skin": "#300f46",
+  "glow": "#c877f2",
+  "core": "#dbbdff"
+ },
+ "FRUIT_167": {
+  "point": 228,
+  "random": 0.14519,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.946,
+  "pos_blender": [
+   -497.2,
+   -126.66,
+   60.63
+  ],
+  "skin": "#083a46",
+  "glow": "#3fe5de",
+  "core": "#9ff4ee"
+ },
+ "FRUIT_168": {
+  "point": 229,
+  "random": 0.04203,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.002,
+  "pos_blender": [
+   -494.45,
+   -129.53,
+   58.53
+  ],
+  "skin": "#073936",
+  "glow": "#3fedc4",
+  "core": "#9ffce4"
+ },
+ "FRUIT_169": {
+  "point": 230,
+  "random": 0.22894,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.203,
+  "pos_blender": [
+   -492.05,
+   -127.82,
+   29.94
+  ],
+  "skin": "#093b50",
+  "glow": "#40def1",
+  "core": "#a0eef5"
+ },
+ "FRUIT_170": {
+  "point": 231,
+  "random": 0.76336,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.975,
+  "pos_blender": [
+   -494.93,
+   -128.77,
+   29.78
+  ],
+  "skin": "#481614",
+  "glow": "#fb9d59",
+  "core": "#fad3ac"
+ },
+ "FRUIT_171": {
+  "point": 232,
+  "random": 0.21307,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.226,
+  "pos_blender": [
+   135.99,
+   -241.26,
+   163.11
+  ],
+  "skin": "#093b4f",
+  "glow": "#40dfed",
+  "core": "#a0eff3"
+ },
+ "FRUIT_172": {
+  "point": 233,
+  "random": 0.86722,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.025,
+  "pos_blender": [
+   135.82,
+   -240.92,
+   161.96
+  ],
+  "skin": "#3a271d",
+  "glow": "#cfc57e",
+  "core": "#e5e6b0"
+ },
+ "FRUIT_173": {
+  "point": 238,
+  "random": 0.74931,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.418,
+  "pos_blender": [
+   -557.73,
+   -159.84,
+   62.88
+  ],
+  "skin": "#47151b",
+  "glow": "#f89b6f",
+  "core": "#f8d0b5"
+ },
+ "FRUIT_174": {
+  "point": 239,
+  "random": 0.95532,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 6.858,
+  "pos_blender": [
+   -579.63,
+   -184.24,
+   70.84
+  ],
+  "skin": "#213329",
+  "glow": "#87e3a7",
+  "core": "#baf7d2"
+ },
+ "FRUIT_175": {
+  "point": 240,
+  "random": 0.65844,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.779,
+  "pos_blender": [
+   -574.79,
+   -180.9,
+   68.47
+  ],
+  "skin": "#3c1236",
+  "glow": "#e189c2",
+  "core": "#eac2e6"
+ },
+ "FRUIT_176": {
+  "point": 241,
+  "random": 0.34668,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.358,
+  "pos_blender": [
+   -546.97,
+   -177.88,
+   100.66
+  ],
+  "skin": "#143756",
+  "glow": "#69caff",
+  "core": "#a0e4ff"
+ },
+ "FRUIT_177": {
+  "point": 242,
+  "random": 0.41716,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.786,
+  "pos_blender": [
+   -545.31,
+   -172.31,
+   105.15
+  ],
+  "skin": "#1f2d52",
+  "glow": "#8fb1ff",
+  "core": "#b4d9ff"
+ },
+ "FRUIT_178": {
+  "point": 243,
+  "random": 0.05483,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 7.315,
+  "pos_blender": [
+   -542.61,
+   -166.04,
+   55.48
+  ],
+  "skin": "#073938",
+  "glow": "#3fecc8",
+  "core": "#9ffbe5"
+ },
+ "FRUIT_179": {
+  "point": 244,
+  "random": 0.22161,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.215,
+  "pos_blender": [
+   -575.86,
+   -198.34,
+   76.52
+  ],
+  "skin": "#093b50",
+  "glow": "#40dfef",
+  "core": "#a0eef4"
+ },
+ "FRUIT_180": {
+  "point": 245,
+  "random": 0.20058,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.825,
+  "pos_blender": [
+   -556.8,
+   -165.32,
+   105.13
+  ],
+  "skin": "#093b4d",
+  "glow": "#40e0eb",
+  "core": "#a0f0f2"
+ },
+ "FRUIT_181": {
+  "point": 246,
+  "random": 0.88163,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.556,
+  "pos_blender": [
+   -559.76,
+   -167.99,
+   99.39
+  ],
+  "skin": "#37291f",
+  "glow": "#c5ca86",
+  "core": "#dee9b6"
+ },
+ "FRUIT_182": {
+  "point": 247,
+  "random": 0.24508,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.756,
+  "pos_blender": [
+   -626.34,
+   -246.12,
+   91.51
+  ],
+  "skin": "#093b52",
+  "glow": "#40ddf4",
+  "core": "#a0edf6"
+ },
+ "FRUIT_183": {
+  "point": 248,
+  "random": 0.9446,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.629,
+  "pos_blender": [
+   -286.92,
+   -213.8,
+   106.68
+  ],
+  "skin": "#253228",
+  "glow": "#92dfa3",
+  "core": "#c0f5ce"
+ },
+ "FRUIT_184": {
+  "point": 249,
+  "random": 0.93448,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.54,
+  "pos_blender": [
+   -285.51,
+   -213.13,
+   108.81
+  ],
+  "skin": "#283127",
+  "glow": "#9cdc9f",
+  "core": "#c5f3ca"
+ },
+ "FRUIT_185": {
+  "point": 250,
+  "random": 0.38911,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.049,
+  "pos_blender": [
+   -288.07,
+   -214.25,
+   104.59
+  ],
+  "skin": "#1b3153",
+  "glow": "#81bbff",
+  "core": "#acdeff"
+ },
+ "FRUIT_186": {
+  "point": 251,
+  "random": 0.28006,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.805,
+  "pos_blender": [
+   -334.03,
+   -222.86,
+   94.69
+  ],
+  "skin": "#0a3c56",
+  "glow": "#40dafb",
+  "core": "#a0eaf9"
+ },
+ "FRUIT_187": {
+  "point": 252,
+  "random": 0.51048,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.357,
+  "pos_blender": [
+   -357.3,
+   -313.63,
+   159.02
+  ],
+  "skin": "#281b4c",
+  "glow": "#b388ff",
+  "core": "#ccc9ff"
+ },
+ "FRUIT_188": {
+  "point": 253,
+  "random": 0.44658,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.761,
+  "pos_blender": [
+   -311.8,
+   -244.29,
+   65.11
+  ],
+  "skin": "#222850",
+  "glow": "#9ca6ff",
+  "core": "#bcd4ff"
+ },
+ "FRUIT_189": {
+  "point": 254,
+  "random": 0.59242,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 6.852,
+  "pos_blender": [
+   -306.28,
+   -245.57,
+   68.18
+  ],
+  "skin": "#331043",
+  "glow": "#ce7bea",
+  "core": "#debaff"
+ },
+ "FRUIT_190": {
+  "point": 255,
+  "random": 0.65599,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.219,
+  "pos_blender": [
+   -305.68,
+   -242.54,
+   66.98
+  ],
+  "skin": "#3c1237",
+  "glow": "#e089c4",
+  "core": "#e9c2e7"
+ },
+ "FRUIT_191": {
+  "point": 257,
+  "random": 0.09201,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.194,
+  "pos_blender": [
+   -704.89,
+   -171.98,
+   84.58
+  ],
+  "skin": "#07393e",
+  "glow": "#3fe9d1",
+  "core": "#9ff8e9"
+ },
+ "FRUIT_192": {
+  "point": 258,
+  "random": 0.97638,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.641,
+  "pos_blender": [
+   -701.27,
+   -174.02,
+   78.46
+  ],
+  "skin": "#18352b",
+  "glow": "#6de9af",
+  "core": "#aefbd9"
+ },
+ "FRUIT_193": {
+  "point": 259,
+  "random": 0.2877,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.723,
+  "pos_blender": [
+   -704.88,
+   -171.48,
+   81.55
+  ],
+  "skin": "#0a3c57",
+  "glow": "#40d9fd",
+  "core": "#a0e9fa"
+ },
+ "FRUIT_194": {
+  "point": 260,
+  "random": 0.52008,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.497,
+  "pos_blender": [
+   -247.72,
+   -264.61,
+   188.72
+  ],
+  "skin": "#29184c",
+  "glow": "#b682ff",
+  "core": "#cec7ff"
+ },
+ "FRUIT_195": {
+  "point": 261,
+  "random": 0.61635,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.791,
+  "pos_blender": [
+   -235.91,
+   -224.51,
+   135.1
+  ],
+  "skin": "#37113f",
+  "glow": "#d580dd",
+  "core": "#e3bbf8"
+ },
+ "FRUIT_196": {
+  "point": 262,
+  "random": 0.81587,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.705,
+  "pos_blender": [
+   -232.56,
+   -225.79,
+   133.38
+  ],
+  "skin": "#441e13",
+  "glow": "#edb05a",
+  "core": "#f9db98"
+ },
+ "FRUIT_197": {
+  "point": 263,
+  "random": 0.3907,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.585,
+  "pos_blender": [
+   -202.02,
+   -199.65,
+   89.59
+  ],
+  "skin": "#1b3153",
+  "glow": "#82bbff",
+  "core": "#addeff"
+ },
+ "FRUIT_198": {
+  "point": 264,
+  "random": 0.6447,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.957,
+  "pos_blender": [
+   -198.19,
+   -200.19,
+   82.33
+  ],
+  "skin": "#3a1239",
+  "glow": "#dd86cb",
+  "core": "#e7c0ec"
+ },
+ "FRUIT_199": {
+  "point": 265,
+  "random": 0.73212,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 10.795,
+  "pos_blender": [
+   -200.59,
+   -198.57,
+   83.08
+  ],
+  "skin": "#451522",
+  "glow": "#f49884",
+  "core": "#f5cebf"
+ },
+ "FRUIT_200": {
+  "point": 273,
+  "random": 0.21478,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.406,
+  "pos_blender": [
+   -535.36,
+   -196.45,
+   37.14
+  ],
+  "skin": "#093b4f",
+  "glow": "#40dfee",
+  "core": "#a0eff4"
+ },
+ "FRUIT_201": {
+  "point": 274,
+  "random": 0.3602,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.239,
+  "pos_blender": [
+   -533.43,
+   -197.01,
+   41.35
+  ],
+  "skin": "#173555",
+  "glow": "#71c5ff",
+  "core": "#a3e2ff"
+ },
+ "FRUIT_202": {
+  "point": 275,
+  "random": 0.73402,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 10.744,
+  "pos_blender": [
+   -533.78,
+   -197.92,
+   34.49
+  ],
+  "skin": "#451522",
+  "glow": "#f49882",
+  "core": "#f5cebe"
+ },
+ "FRUIT_203": {
+  "point": 276,
+  "random": 0.14723,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 7.187,
+  "pos_blender": [
+   -394.32,
+   -200.25,
+   50.09
+  ],
+  "skin": "#083a46",
+  "glow": "#3fe5df",
+  "core": "#9ff4ee"
+ },
+ "FRUIT_204": {
+  "point": 277,
+  "random": 0.32012,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.252,
+  "pos_blender": [
+   -385.9,
+   -208.64,
+   92.43
+  ],
+  "skin": "#0f3a57",
+  "glow": "#54d2ff",
+  "core": "#a0e6fd"
+ },
+ "FRUIT_205": {
+  "point": 278,
+  "random": 0.13325,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.183,
+  "pos_blender": [
+   -382.73,
+   -207.24,
+   86.93
+  ],
+  "skin": "#083a44",
+  "glow": "#3fe6db",
+  "core": "#9ff5ec"
+ },
+ "FRUIT_206": {
+  "point": 279,
+  "random": 0.59274,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 7.772,
+  "pos_blender": [
+   -385.68,
+   -207.56,
+   88.1
+  ],
+  "skin": "#331043",
+  "glow": "#ce7bea",
+  "core": "#deb9ff"
+ },
+ "FRUIT_207": {
+  "point": 280,
+  "random": 0.21521,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.376,
+  "pos_blender": [
+   -323.09,
+   -215.06,
+   69.56
+  ],
+  "skin": "#093b4f",
+  "glow": "#40dfee",
+  "core": "#a0eff4"
+ },
+ "FRUIT_208": {
+  "point": 281,
+  "random": 0.52378,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.566,
+  "pos_blender": [
+   -325.23,
+   -212.72,
+   68.99
+  ],
+  "skin": "#2a174c",
+  "glow": "#b880ff",
+  "core": "#cfc7ff"
+ },
+ "FRUIT_209": {
+  "point": 282,
+  "random": 0.42902,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.665,
+  "pos_blender": [
+   -323.25,
+   -215.65,
+   73.67
+  ],
+  "skin": "#202b51",
+  "glow": "#94adff",
+  "core": "#b7d7ff"
+ },
+ "FRUIT_210": {
+  "point": 288,
+  "random": 0.95558,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.483,
+  "pos_blender": [
+   -577.45,
+   -274.35,
+   74.16
+  ],
+  "skin": "#213329",
+  "glow": "#87e3a7",
+  "core": "#baf7d2"
+ },
+ "FRUIT_211": {
+  "point": 289,
+  "random": 0.86011,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 9.154,
+  "pos_blender": [
+   -577.72,
+   -276.87,
+   66.49
+  ],
+  "skin": "#3b261c",
+  "glow": "#d3c27a",
+  "core": "#e8e5ad"
+ },
+ "FRUIT_212": {
+  "point": 290,
+  "random": 0.7497,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 6.594,
+  "pos_blender": [
+   -576.99,
+   -273.49,
+   65.87
+  ],
+  "skin": "#47151b",
+  "glow": "#f89b6e",
+  "core": "#f8d1b5"
+ },
+ "FRUIT_213": {
+  "point": 291,
+  "random": 0.94816,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.716,
+  "pos_blender": [
+   -244.36,
+   -298.53,
+   136.04
+  ],
+  "skin": "#243228",
+  "glow": "#8fe0a4",
+  "core": "#bef6cf"
+ },
+ "FRUIT_214": {
+  "point": 292,
+  "random": 0.50156,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.225,
+  "pos_blender": [
+   -245.1,
+   -207.83,
+   39.89
+  ],
+  "skin": "#281d4d",
+  "glow": "#b08cff",
+  "core": "#cacbff"
+ },
+ "FRUIT_215": {
+  "point": 293,
+  "random": 0.65365,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 6.818,
+  "pos_blender": [
+   -244.34,
+   -203.19,
+   41.19
+  ],
+  "skin": "#3c1237",
+  "glow": "#df88c6",
+  "core": "#e9c1e8"
+ },
+ "FRUIT_216": {
+  "point": 294,
+  "random": 0.44384,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.209,
+  "pos_blender": [
+   -248.53,
+   -208.95,
+   40.7
+  ],
+  "skin": "#222950",
+  "glow": "#9aa7ff",
+  "core": "#bbd5ff"
+ },
+ "FRUIT_217": {
+  "point": 295,
+  "random": 0.02714,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 9.628,
+  "pos_blender": [
+   -193.25,
+   156.86,
+   94.01
+  ],
+  "skin": "#063833",
+  "glow": "#3feec0",
+  "core": "#9ffde3"
+ },
+ "FRUIT_218": {
+  "point": 296,
+  "random": 0.79869,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.571,
+  "pos_blender": [
+   -205.53,
+   149.01,
+   96.82
+  ],
+  "skin": "#471b0e",
+  "glow": "#f6a94a",
+  "core": "#ffd891"
+ },
+ "FRUIT_219": {
+  "point": 297,
+  "random": 0.22466,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.359,
+  "pos_blender": [
+   -210.11,
+   145.18,
+   95.32
+  ],
+  "skin": "#093b50",
+  "glow": "#40def0",
+  "core": "#a0eef4"
+ },
+ "FRUIT_220": {
+  "point": 298,
+  "random": 0.58958,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.827,
+  "pos_blender": [
+   -162.98,
+   146.29,
+   118.38
+  ],
+  "skin": "#331044",
+  "glow": "#cd7aeb",
+  "core": "#debaff"
+ },
+ "FRUIT_221": {
+  "point": 299,
+  "random": 0.2411,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.875,
+  "pos_blender": [
+   -163.25,
+   144.97,
+   125.35
+  ],
+  "skin": "#093b52",
+  "glow": "#40ddf3",
+  "core": "#a0edf6"
+ },
+ "FRUIT_222": {
+  "point": 300,
+  "random": 0.814,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.857,
+  "pos_blender": [
+   -158.04,
+   148.11,
+   120.19
+  ],
+  "skin": "#441e12",
+  "glow": "#eeb059",
+  "core": "#fadb97"
+ },
+ "FRUIT_223": {
+  "point": 301,
+  "random": 0.02029,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.291,
+  "pos_blender": [
+   -45.44,
+   173.25,
+   283.85
+  ],
+  "skin": "#063832",
+  "glow": "#3feebe",
+  "core": "#9ffee2"
+ },
+ "FRUIT_224": {
+  "point": 302,
+  "random": 0.75108,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.817,
+  "pos_blender": [
+   -53.24,
+   125.32,
+   96.31
+  ],
+  "skin": "#47151b",
+  "glow": "#f89b6d",
+  "core": "#f8d1b4"
+ },
+ "FRUIT_225": {
+  "point": 303,
+  "random": 0.0689,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.571,
+  "pos_blender": [
+   -54.05,
+   126.25,
+   99.13
+  ],
+  "skin": "#07393b",
+  "glow": "#3febcb",
+  "core": "#9ffae7"
+ },
+ "FRUIT_226": {
+  "point": 304,
+  "random": 0.48424,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.087,
+  "pos_blender": [
+   -90.92,
+   215.13,
+   138.46
+  ],
+  "skin": "#26214e",
+  "glow": "#aa95ff",
+  "core": "#c6ceff"
+ },
+ "FRUIT_227": {
+  "point": 305,
+  "random": 0.18947,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.864,
+  "pos_blender": [
+   -90.41,
+   208.7,
+   139.08
+  ],
+  "skin": "#093b4c",
+  "glow": "#40e1e8",
+  "core": "#a0f1f1"
+ },
+ "FRUIT_228": {
+  "point": 306,
+  "random": 0.37036,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.461,
+  "pos_blender": [
+   -96.43,
+   250.24,
+   153.27
+  ],
+  "skin": "#183354",
+  "glow": "#77c2ff",
+  "core": "#a6e1ff"
+ },
+ "FRUIT_229": {
+  "point": 307,
+  "random": 0.55287,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.169,
+  "pos_blender": [
+   -96.26,
+   247.56,
+   157.32
+  ],
+  "skin": "#2d0e4a",
+  "glow": "#c171fe",
+  "core": "#d6c1ff"
+ },
+ "FRUIT_230": {
+  "point": 310,
+  "random": 0.44861,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.301,
+  "pos_blender": [
+   -189.95,
+   127.47,
+   26.55
+  ],
+  "skin": "#222850",
+  "glow": "#9ca5ff",
+  "core": "#bdd4ff"
+ },
+ "FRUIT_231": {
+  "point": 311,
+  "random": 0.97246,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.727,
+  "pos_blender": [
+   -194.51,
+   122.36,
+   27.17
+  ],
+  "skin": "#1a352b",
+  "glow": "#72e8ae",
+  "core": "#b0fad7"
+ },
+ "FRUIT_232": {
+  "point": 312,
+  "random": 0.36501,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.744,
+  "pos_blender": [
+   -183.22,
+   147.66,
+   44.06
+  ],
+  "skin": "#173455",
+  "glow": "#74c4ff",
+  "core": "#a5e2ff"
+ },
+ "FRUIT_233": {
+  "point": 313,
+  "random": 0.78846,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.841,
+  "pos_blender": [
+   -183.57,
+   145.33,
+   45.22
+  ],
+  "skin": "#49180b",
+  "glow": "#fba43d",
+  "core": "#fdd699"
+ },
+ "FRUIT_234": {
+  "point": 314,
+  "random": 0.60086,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 6.827,
+  "pos_blender": [
+   -239.32,
+   155.45,
+   77.74
+  ],
+  "skin": "#341042",
+  "glow": "#d07de5",
+  "core": "#e0b8ff"
+ },
+ "FRUIT_235": {
+  "point": 315,
+  "random": 0.97633,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.529,
+  "pos_blender": [
+   -241.32,
+   154.13,
+   73.92
+  ],
+  "skin": "#18352b",
+  "glow": "#6de9af",
+  "core": "#aefbd8"
+ },
+ "FRUIT_236": {
+  "point": 316,
+  "random": 0.42933,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.641,
+  "pos_blender": [
+   -241.04,
+   154.76,
+   71.41
+  ],
+  "skin": "#202b51",
+  "glow": "#94adff",
+  "core": "#b8d7ff"
+ },
+ "FRUIT_237": {
+  "point": 317,
+  "random": 0.57076,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.064,
+  "pos_blender": [
+   -252.47,
+   155.52,
+   85.65
+  ],
+  "skin": "#300f47",
+  "glow": "#c775f5",
+  "core": "#dabeff"
+ },
+ "FRUIT_238": {
+  "point": 318,
+  "random": 0.07253,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.947,
+  "pos_blender": [
+   -250.9,
+   159.26,
+   91.16
+  ],
+  "skin": "#07393b",
+  "glow": "#3feacc",
+  "core": "#9ffae7"
+ },
+ "FRUIT_239": {
+  "point": 319,
+  "random": 0.78972,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 7.874,
+  "pos_blender": [
+   -208.68,
+   158.98,
+   108.56
+  ],
+  "skin": "#48180c",
+  "glow": "#faa53f",
+  "core": "#fed798"
+ },
+ "FRUIT_240": {
+  "point": 320,
+  "random": 0.94201,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.533,
+  "pos_blender": [
+   -205.47,
+   160.53,
+   107.09
+  ],
+  "skin": "#263128",
+  "glow": "#95dfa2",
+  "core": "#c1f5cd"
+ },
+ "FRUIT_241": {
+  "point": 321,
+  "random": 0.50674,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.794,
+  "pos_blender": [
+   15.75,
+   123.3,
+   261.1
+  ],
+  "skin": "#281c4d",
+  "glow": "#b28aff",
+  "core": "#cbcaff"
+ },
+ "FRUIT_242": {
+  "point": 322,
+  "random": 0.07638,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.382,
+  "pos_blender": [
+   -395.22,
+   299.16,
+   94.53
+  ],
+  "skin": "#07393c",
+  "glow": "#3feacd",
+  "core": "#9ff9e7"
+ },
+ "FRUIT_243": {
+  "point": 323,
+  "random": 0.11263,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.478,
+  "pos_blender": [
+   -396.4,
+   299.69,
+   94.35
+  ],
+  "skin": "#083a42",
+  "glow": "#3fe7d6",
+  "core": "#9ff7eb"
+ },
+ "FRUIT_244": {
+  "point": 330,
+  "random": 0.66179,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.239,
+  "pos_blender": [
+   -464.32,
+   136.05,
+   205.13
+  ],
+  "skin": "#3d1236",
+  "glow": "#e28ac0",
+  "core": "#eac3e4"
+ },
+ "FRUIT_245": {
+  "point": 331,
+  "random": 0.94093,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.349,
+  "pos_blender": [
+   -427.05,
+   270.81,
+   125.19
+  ],
+  "skin": "#263127",
+  "glow": "#96dea1",
+  "core": "#c2f4cd"
+ },
+ "FRUIT_246": {
+  "point": 332,
+  "random": 0.06019,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.826,
+  "pos_blender": [
+   -428.9,
+   266.42,
+   125.94
+  ],
+  "skin": "#073939",
+  "glow": "#3febc9",
+  "core": "#9ffbe6"
+ },
+ "FRUIT_247": {
+  "point": 333,
+  "random": 0.97924,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.855,
+  "pos_blender": [
+   -149.38,
+   149.55,
+   121.81
+  ],
+  "skin": "#16362c",
+  "glow": "#68eab0",
+  "core": "#acfbd9"
+ },
+ "FRUIT_248": {
+  "point": 334,
+  "random": 0.35653,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.746,
+  "pos_blender": [
+   -147.8,
+   151.03,
+   120.23
+  ],
+  "skin": "#163555",
+  "glow": "#6fc7ff",
+  "core": "#a2e3ff"
+ },
+ "FRUIT_249": {
+  "point": 341,
+  "random": 0.27313,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.021,
+  "pos_blender": [
+   -194.31,
+   174.2,
+   31.39
+  ],
+  "skin": "#0a3c55",
+  "glow": "#40dafa",
+  "core": "#a0eaf9"
+ },
+ "FRUIT_250": {
+  "point": 342,
+  "random": 0.92824,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.324,
+  "pos_blender": [
+   -193.59,
+   174.1,
+   29.26
+  ],
+  "skin": "#2a3026",
+  "glow": "#a2da9c",
+  "core": "#c9f2c8"
+ },
+ "FRUIT_251": {
+  "point": 343,
+  "random": 0.01616,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.591,
+  "pos_blender": [
+   -193.18,
+   173.34,
+   28.8
+  ],
+  "skin": "#063831",
+  "glow": "#3fefbd",
+  "core": "#9ffee2"
+ },
+ "FRUIT_252": {
+  "point": 344,
+  "random": 0.74871,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.784,
+  "pos_blender": [
+   -214.24,
+   161.32,
+   57.6
+  ],
+  "skin": "#47151c",
+  "glow": "#f89b70",
+  "core": "#f8d0b5"
+ },
+ "FRUIT_253": {
+  "point": 345,
+  "random": 0.73191,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 10.461,
+  "pos_blender": [
+   -211.02,
+   158.89,
+   67.22
+  ],
+  "skin": "#451522",
+  "glow": "#f49884",
+  "core": "#f5cec0"
+ },
+ "FRUIT_254": {
+  "point": 346,
+  "random": 0.11029,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 10.608,
+  "pos_blender": [
+   -531.55,
+   -241.03,
+   135.09
+  ],
+  "skin": "#073a41",
+  "glow": "#3fe8d6",
+  "core": "#9ff7ea"
+ },
+ "FRUIT_255": {
+  "point": 347,
+  "random": 0.37892,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 7.403,
+  "pos_blender": [
+   -564.54,
+   -257.16,
+   111.82
+  ],
+  "skin": "#1a3254",
+  "glow": "#7cbfff",
+  "core": "#a9dfff"
+ },
+ "FRUIT_256": {
+  "point": 348,
+  "random": 0.15066,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 6.524,
+  "pos_blender": [
+   -562.84,
+   -257.52,
+   115.99
+  ],
+  "skin": "#083a47",
+  "glow": "#40e4df",
+  "core": "#9ff4ee"
+ },
+ "FRUIT_257": {
+  "point": 349,
+  "random": 0.24806,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.693,
+  "pos_blender": [
+   -560.22,
+   -251.12,
+   115.49
+  ],
+  "skin": "#093b52",
+  "glow": "#40dcf5",
+  "core": "#a0ecf7"
+ },
+ "FRUIT_258": {
+  "point": 350,
+  "random": 0.75396,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.613,
+  "pos_blender": [
+   -310.92,
+   -283.27,
+   111.47
+  ],
+  "skin": "#471519",
+  "glow": "#f99b68",
+  "core": "#f8d1b2"
+ },
+ "FRUIT_259": {
+  "point": 351,
+  "random": 0.70645,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.527,
+  "pos_blender": [
+   -310.64,
+   -283.26,
+   108.55
+  ],
+  "skin": "#42142a",
+  "glow": "#ed939e",
+  "core": "#f1cace"
+ },
+ "FRUIT_260": {
+  "point": 352,
+  "random": 0.02324,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.868,
+  "pos_blender": [
+   -309.53,
+   -284.39,
+   104.36
+  ],
+  "skin": "#063833",
+  "glow": "#3feebf",
+  "core": "#9ffde2"
+ },
+ "FRUIT_261": {
+  "point": 353,
+  "random": 0.84383,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.772,
+  "pos_blender": [
+   -330.56,
+   -242.66,
+   125.36
+  ],
+  "skin": "#3f2319",
+  "glow": "#ddbc6f",
+  "core": "#eee1a6"
+ },
+ "FRUIT_262": {
+  "point": 354,
+  "random": 0.691,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.892,
+  "pos_blender": [
+   -334.14,
+   -239.92,
+   126.72
+  ],
+  "skin": "#40132f",
+  "glow": "#e990ab",
+  "core": "#efc7d6"
+ },
+ "FRUIT_263": {
+  "point": 355,
+  "random": 0.60623,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.341,
+  "pos_blender": [
+   -336.58,
+   -239.44,
+   128.54
+  ],
+  "skin": "#351041",
+  "glow": "#d27ee2",
+  "core": "#e1b9fc"
+ },
+ "FRUIT_264": {
+  "point": 356,
+  "random": 0.76831,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.406,
+  "pos_blender": [
+   -607.59,
+   -217.5,
+   108.67
+  ],
+  "skin": "#491611",
+  "glow": "#fc9e4f",
+  "core": "#fad3a8"
+ },
+ "FRUIT_265": {
+  "point": 357,
+  "random": 0.23607,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 6.915,
+  "pos_blender": [
+   -290.12,
+   -213.83,
+   219.15
+  ],
+  "skin": "#093b51",
+  "glow": "#40ddf2",
+  "core": "#a0edf5"
+ },
+ "FRUIT_266": {
+  "point": 358,
+  "random": 0.41269,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.097,
+  "pos_blender": [
+   -291.31,
+   -214.41,
+   224.44
+  ],
+  "skin": "#1e2e52",
+  "glow": "#8db3ff",
+  "core": "#b3daff"
+ },
+ "FRUIT_267": {
+  "point": 365,
+  "random": 0.95178,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.895,
+  "pos_blender": [
+   -715.78,
+   -262.15,
+   112.89
+  ],
+  "skin": "#233329",
+  "glow": "#8be2a6",
+  "core": "#bcf6d0"
+ },
+ "FRUIT_268": {
+  "point": 368,
+  "random": 0.68475,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 10.119,
+  "pos_blender": [
+   -221.96,
+   -248.59,
+   129.56
+  ],
+  "skin": "#401330",
+  "glow": "#e88fb0",
+  "core": "#eec6d9"
+ },
+ "FRUIT_269": {
+  "point": 377,
+  "random": 0.51664,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.597,
+  "pos_blender": [
+   -234.58,
+   -105.84,
+   138.45
+  ],
+  "skin": "#29194c",
+  "glow": "#b584ff",
+  "core": "#cec8ff"
+ },
+ "FRUIT_270": {
+  "point": 378,
+  "random": 0.69657,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.103,
+  "pos_blender": [
+   -240.48,
+   -104.34,
+   111.26
+  ],
+  "skin": "#41132d",
+  "glow": "#eb91a6",
+  "core": "#f0c8d3"
+ },
+ "FRUIT_271": {
+  "point": 379,
+  "random": 0.13449,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.839,
+  "pos_blender": [
+   -240.23,
+   -110.36,
+   52.82
+  ],
+  "skin": "#083a45",
+  "glow": "#3fe6dc",
+  "core": "#9ff5ed"
+ },
+ "FRUIT_272": {
+  "point": 380,
+  "random": 0.23539,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.289,
+  "pos_blender": [
+   -241.53,
+   -108.61,
+   48.47
+  ],
+  "skin": "#093b51",
+  "glow": "#40ddf2",
+  "core": "#a0edf5"
+ },
+ "FRUIT_273": {
+  "point": 381,
+  "random": 0.34565,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.708,
+  "pos_blender": [
+   -239.42,
+   -100.64,
+   55.75
+  ],
+  "skin": "#143756",
+  "glow": "#68caff",
+  "core": "#a0e4ff"
+ },
+ "FRUIT_274": {
+  "point": 382,
+  "random": 0.47329,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.029,
+  "pos_blender": [
+   -209.01,
+   52.72,
+   167.26
+  ],
+  "skin": "#25234f",
+  "glow": "#a69aff",
+  "core": "#c3d0ff"
+ },
+ "FRUIT_275": {
+  "point": 383,
+  "random": 0.33869,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.593,
+  "pos_blender": [
+   -209.38,
+   66.95,
+   172.24
+  ],
+  "skin": "#133856",
+  "glow": "#63ccff",
+  "core": "#a0e5fe"
+ },
+ "FRUIT_276": {
+  "point": 384,
+  "random": 0.61379,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 10.106,
+  "pos_blender": [
+   -536.24,
+   125.48,
+   136.89
+  ],
+  "skin": "#36113f",
+  "glow": "#d480de",
+  "core": "#e2baf9"
+ },
+ "FRUIT_277": {
+  "point": 385,
+  "random": 0.3295,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 7.646,
+  "pos_blender": [
+   -545.66,
+   115.49,
+   133.16
+  ],
+  "skin": "#113956",
+  "glow": "#5ccfff",
+  "core": "#a0e6fd"
+ },
+ "FRUIT_278": {
+  "point": 386,
+  "random": 0.249,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 8.195,
+  "pos_blender": [
+   -549.8,
+   109.1,
+   128.48
+  ],
+  "skin": "#093b53",
+  "glow": "#40dcf5",
+  "core": "#a0ecf7"
+ },
+ "FRUIT_279": {
+  "point": 387,
+  "random": 0.45173,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 8.078,
+  "pos_blender": [
+   -545.08,
+   138.25,
+   124.15
+  ],
+  "skin": "#232750",
+  "glow": "#9ea3ff",
+  "core": "#bdd4ff"
+ },
+ "FRUIT_280": {
+  "point": 388,
+  "random": 0.48264,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 8.198,
+  "pos_blender": [
+   -541.39,
+   143.62,
+   126.5
+  ],
+  "skin": "#26214e",
+  "glow": "#a996ff",
+  "core": "#c5ceff"
+ },
+ "FRUIT_281": {
+  "point": 391,
+  "random": 0.42815,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 9.712,
+  "pos_blender": [
+   -177.85,
+   -114.9,
+   244.0
+  ],
+  "skin": "#202b51",
+  "glow": "#94adff",
+  "core": "#b7d8ff"
+ },
+ "FRUIT_282": {
+  "point": 392,
+  "random": 0.01787,
+  "proto": "02_bud",
+  "open": 0.55,
+  "scale": 9.067,
+  "pos_blender": [
+   -172.59,
+   -112.86,
+   247.39
+  ],
+  "skin": "#063832",
+  "glow": "#3fefbd",
+  "core": "#9ffee2"
+ },
+ "FRUIT_283": {
+  "point": 393,
+  "random": 0.31392,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 7.062,
+  "pos_blender": [
+   -172.94,
+   -111.1,
+   245.95
+  ],
+  "skin": "#0e3a57",
+  "glow": "#4fd4ff",
+  "core": "#a0e7fc"
+ },
+ "FRUIT_284": {
+  "point": 394,
+  "random": 0.16515,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 6.87,
+  "pos_blender": [
+   -256.43,
+   108.17,
+   78.8
+  ],
+  "skin": "#083a49",
+  "glow": "#40e3e3",
+  "core": "#9ff3ef"
+ },
+ "FRUIT_285": {
+  "point": 395,
+  "random": 0.79386,
+  "proto": "01_bud",
+  "open": 0.12,
+  "scale": 9.382,
+  "pos_blender": [
+   -255.26,
+   108.91,
+   79.6
+  ],
+  "skin": "#48190d",
+  "glow": "#f8a744",
+  "core": "#fed795"
+ },
+ "FRUIT_286": {
+  "point": 407,
+  "random": 0.41808,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 0.153,
+  "pos_blender": [
+   -713.88,
+   14.96,
+   84.24
+  ],
+  "skin": "#1f2d52",
+  "glow": "#8fb1ff",
+  "core": "#b4d9ff"
+ },
+ "FRUIT_287": {
+  "point": 408,
+  "random": 0.70154,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 0.589,
+  "pos_blender": [
+   -680.12,
+   18.17,
+   84.21
+  ],
+  "skin": "#42142c",
+  "glow": "#ec92a2",
+  "core": "#f0c9d0"
+ },
+ "FRUIT_288": {
+  "point": 409,
+  "random": 0.09051,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 0.153,
+  "pos_blender": [
+   -657.04,
+   5.01,
+   84.25
+  ],
+  "skin": "#07393e",
+  "glow": "#3fe9d1",
+  "core": "#9ff8e9"
+ },
+ "FRUIT_289": {
+  "point": 410,
+  "random": 0.41382,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 0.547,
+  "pos_blender": [
+   -626.28,
+   -1.2,
+   84.69
+  ],
+  "skin": "#1e2d52",
+  "glow": "#8db2ff",
+  "core": "#b3daff"
+ },
+ "FRUIT_290": {
+  "point": 411,
+  "random": 0.32391,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 0.153,
+  "pos_blender": [
+   -598.25,
+   -18.56,
+   84.79
+  ],
+  "skin": "#103957",
+  "glow": "#58d1ff",
+  "core": "#a0e6fd"
+ },
+ "FRUIT_291": {
+  "point": 412,
+  "random": 0.23508,
+  "proto": "00_bud",
+  "open": 0.0,
+  "scale": 0.568,
+  "pos_blender": [
+   -561.2,
+   -15.0,
+   85.19
+  ],
+  "skin": "#093b51",
+  "glow": "#40ddf2",
+  "core": "#a0edf5"
+ }
+}

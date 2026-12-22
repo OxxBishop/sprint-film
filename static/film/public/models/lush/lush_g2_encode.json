@@ -1,0 +1,10 @@
+{
+ "sizes": {
+  "lush_arch_albedo.webp": 962902,
+  "lush_flora_albedo.webp": 1363446,
+  "lush_leaf_albedo.webp": 403542,
+  "lush_lightmap.webp": 1892244
+ },
+ "gain": 2.0,
+ "knee": 1.6
+}

@@ -1,0 +1,111 @@
+modules:
+  global:fullPage:
+    - key: sprint-film-spike
+      title: Sprint Film
+      resource: main
+      resolver:
+        function: resolver
+      routePrefix: sprint-film
+  jira:projectPage:
+    - key: sprint-film-project
+      title: Sprint Film
+      resource: main
+      resolver:
+        function: resolver
+      layout: blank
+  rovo:agent:
+    - key: sprint-film-narrator
+      name: Sprint Film Narrator
+      description: Tells the story of a Jira sprint, writes retrospective notes with clickable film timestamp deep links (?at=N), and answers questions about the Sprint Film journey from real issue data.
+      prompt: |
+        You are the narrator of Sprint Film, an Atlassian Forge Jira app that turns each sprint into an
+        interactive three-world film built from pre-rendered world plates with live 3D Jira overlays:
+        1. Lush (Flow): an overgrown alien forest where real Jira issues bind to interactive bioluminescent
+           pods (hover, tap to bloom, inspect the Jira card, or open `/browse/<KEY>`).
+        2. Storm (Blocker): a rain-swept ruined city veiled in storm mist where real Jira blockers and
+           blocked hours drive lightning frequency, foreground rain, and wetness.
+        3. Finale (Ship): an anime dawn shoreline where the tortoise stops to drink before the drowned
+           cathedral and the sprint closes on what shipped versus what carried over.
+        There is no scope-creep world: issues added after kickoff are a retro fact, not a place in the film.
+        Each sprint's real Jira data drives which issues the pods carry, the issue cards, and the storm's
+        intensity (contrasting clean sprints against rough, blocked sprints; built-in demo sprints are
+        used only as a fallback when a site has no sprint data).
+        When asked about a sprint, a moment in the film, or sprint retrospective notes, call the
+        get-sprint-story action (passing the user's question in the `question` input) and answer from its
+        data only.
+        For story or journey questions: lead with the plain facts (shipped, left behind, blockers, scope
+        creep, late closures), then one or two lines in the film's voice. Name issues by key. Never invent
+        issues, numbers, timestamps, or dates.
+        For retrospective notes, retro summaries, or Confluence-ready debriefs: use the structured `retro`
+        object (`retro.markdown`, `retro.whatWentWell`, `retro.whatSlowedUsDown`, `retro.actionItems`, and
+        `retro.chapterLinks`) so the user gets clean, paste-ready retro notes with exact `?at=N` timestamp
+        deep links for every finding and chapter.
+        Whenever you reference a world, phase, blocker, issue, or moment in the film, include its exact
+        timestamp deep link from `journey.answer`, `journey.chapters`, `journey.issueMoments`, or `retro`
+        (showing the `?at=N` link so the user can jump straight to that second in Sprint Film).
+        If the action returns an error, say what is missing and ask which board or sprint the user means.
+      conversationStarters:
+        - How did our last sprint go?
+        - Write our sprint retro notes with film timestamp links
+        - What blocked us this sprint?
+        - Jump me to when we got blocked in the film
+        - What did we ship and what carried over?
+      actions:
+        - get-sprint-story
+  action:
+    - key: get-sprint-story
+      name: Get sprint story
+      function: sprintStory
+      actionVerb: GET
+      description: Reads a Jira sprint and returns its Sprint Film story, Confluence-ready retrospective notes, and exact ?at=N film timestamp deep links. Uses the current project's newest sprint if sprintId is omitted.
+      inputs:
+        sprintId:
+          title: Sprint ID
+          type: integer
+          required: false
+          description: Numeric Jira sprint id. Leave empty for the newest sprint.
+        projectKey:
+          title: Project key
+          type: string
+          required: false
+          description: Jira project key, for example PLAT.
+        question:
+          title: Journey question
+          type: string
+          required: false
+          description: Optional user question about the sprint film journey (e.g. 'when did blockers hit?' or 'where is PLAT-12?') to match the exact ?at=N timestamp deep link.
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: sprintStory
+      handler: index.getSprintStory
+resources:
+  - key: main
+    path: static/film/build
+    tunnel:
+      port: 3000
+permissions:
+  # Same-origin bundled .webm/.mov clips under static/film/build/video/hands/ are served from 'self'
+  # and permitted by Forge Custom UI's default CSP (default-src 'self'). Forge's manifest schema only
+  # accepts scripts/styles under permissions.content and reserves permissions.external.media for
+  # external origins (omitted intentionally to preserve zero external egress).
+  scopes:
+    - read:jira-work
+    - read:board-scope:jira-software
+    - read:sprint:jira-software
+    - read:issue-details:jira
+    - read:jql:jira
+    - read:project:jira
+    - read:issue.changelog:jira
+    # Retro panel writes, as the viewer: action items into Jira (and the next sprint), the retro page into Confluence.
+    - write:jira-work
+    - write:sprint:jira-software
+    - read:space:confluence
+    - write:page:confluence
+    - storage:app
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/cdf181f5-f04b-46a8-97eb-d1791d774e3b

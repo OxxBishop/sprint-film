@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "world": "mirage_storm",
+  "fps": 24,
+  "duration": 27.5,
+  "near": 0.2,
+  "far": 4000.0,
+  "plate_fov": 44.0,
+  "holds": [],
+  "cues": {
+    "mirages": [
+      {
+        "id": "storm",
+        "form_t": 0.0,
+        "vo_t": 16.0,
+        "touch_t": 17.5,
+        "side": "right",
+        "targetBalc": null,
+        "touch_uv": [
+          0.5,
+          0.44
+        ]
+      }
+    ],
+    "giant_reveal_t": 3.3,
+    "giant_exit_t": 13.8,
+    "flashes": [
+      {
+        "t": 0.4,
+        "strength": 0.8,
+        "kind": "big"
+      },
+      {
+        "t": 0.8,
+        "strength": 1.0,
+        "kind": "big"
+      }
+    ],
+    "disperse_t": 17.5,
+    "finale_clear_t": 24.0,
+    "handoff_t": 27.5,
+    "notes": "Starts inside the live lushFogWall wrap (plate t=0 = fog fully wrapped). Storm mirage greyed inside the wall; touch at 17.5 s turns it to smoke clouds that disperse onto the finale sea + cathedral (clear by ~24 s). Last frame matches finale_cut first frame framing (cath z .58); finale_cut is letterboxed with baked balcony, so hide live balcony/hands at handoff."
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "t": 0.0,
+      "pos": [
+        0.0,
+        88.0,
+        0.0
+      ],
+      "quat": [
+        0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "fov": 44.0
+    },
+    {
+      "frame": 659,
+      "t": 27.45833,
+      "pos": [
+        0.0,
+        88.0,
+        0.0
+      ],
+      "quat": [
+        0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "fov": 44.0
+    }
+  ]
+}
