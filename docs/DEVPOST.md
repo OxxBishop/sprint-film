@@ -16,7 +16,7 @@
    - `storage:app` for per-user caching.
    - Zero external egress (`v2.4.0` on `production`, verified **Runs on Atlassian** eligible).
 3. **Open Sprint Film:** from a **Jira Scrum project sidebar -> Sprint Film** (or **More -> Sprint Film**), or directly via the installed full-page route (`/apps/full-page/<installId>/sprint-film`). Pick any Scrum board and sprint on your site.
-4. **Open the Rovo Narrator:** **Rovo Chat -> Sprint Film Narrator** (installing on both Jira and Confluence registers two `Sprint Film Narrator` entries in the picker, one per product; either works on the same site, and the Confluence install enables retro publishing). Ask *"How did our last sprint go?"* or *"Write our sprint retro notes with film timestamp links"*.
+4. **Open the Rovo Narrator:** **Rovo Chat -> Sprint Film Narrator** (installing on both Jira and Confluence registers two `Sprint Film Narrator` entries in the picker, one per product; either works on the same site, and the Confluence install enables retro publishing). Ask *"How did our last sprint go?"* or *"Write our sprint retro notes with film timestamp links"*. On a brand-new Atlassian site, Rovo chat can take a while to appear after provisioning; Sprint Film itself works fully without Rovo.
 5. **Fresh or empty site:** if the site has no Scrum sprints, or the selected sprint has `0` issues, Sprint Film offers the built-in **Sample Sprint (`DEMO Sprint 14`)**. Any real sprint with at least one issue plays your own issues.
 
 ---

@@ -12,6 +12,12 @@ An Atlassian Forge Custom UI interactive 3D sprint retrospective film and Rovo N
 - `CREDITS.md`, `assets/CREDITS.md`, `assets/AI-USE.md`: Full third-party asset attributions and AI-assisted art log.
 - `LICENSE`: MIT License.
 
+## Judge / Testing Notes
+
+- Open **Sprint Film** from a Jira Scrum project sidebar (**Sprint Film** or **More -> Sprint Film**) or from the installed full-page route (`/apps/full-page/<installId>/sprint-film`).
+- On a brand-new site with no started sprints yet, Sprint Film automatically plays the built-in sample sprint (`DEMO Sprint 14`).
+- On a brand-new Atlassian site, Rovo chat can take a while to appear after provisioning. Sprint Film works fully without Rovo.
+
 ## Development & Verification
 
 ```bash
